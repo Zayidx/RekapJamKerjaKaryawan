@@ -2,18 +2,17 @@
 
 namespace App\Http\Controllers;
 
-use App\Http\Requests\StoreCustomerProjectRequest;
 use App\Http\Requests\StoreEquipmentRequest;
 use App\Http\Requests\StoreOperatorRequest;
-use App\Http\Requests\UpdateCustomerProjectRequest;
 use App\Http\Requests\UpdateEquipmentRequest;
 use App\Http\Requests\UpdateOperatorRequest;
-use App\Models\CustomerProject;
 use App\Models\Equipment;
 use App\Models\Operator;
 use App\Models\User;
+use App\Support\EquipmentCodeSorter;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
+use Illuminate\Pagination\LengthAwarePaginator;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\View\View;
@@ -23,17 +22,33 @@ class AdminMasterController extends Controller
     public function equipmentIndex(Request $request): View
     {
         $sort = $request->string('sort')->toString();
-        $direction = $request->string('direction')->toString() === 'asc' ? 'asc' : 'desc';
-        $sort = in_array($sort, ['code', 'name', 'is_active', 'notes'], true) ? $sort : 'name';
+        $sort = in_array($sort, ['code', 'is_active', 'notes'], true) ? $sort : 'code';
+        $requestedDirection = $request->string('direction')->toString();
+        $direction = $requestedDirection === '' ? 'asc' : ($requestedDirection === 'asc' ? 'asc' : 'desc');
         $perPage = min(100, max(10, (int) $request->integer('per_page', 20)));
-        $equipment = Equipment::query()->orderBy($sort, $direction)->orderBy('id')->paginate($perPage)->withQueryString();
+        if ($sort === 'code') {
+            $all = EquipmentCodeSorter::sortCollection(Equipment::all());
+            if ($direction === 'desc') {
+                $all = $all->reverse()->values();
+            }
+            $page = max(1, (int) $request->integer('page', 1));
+            $items = $all->forPage($page, $perPage)->values();
+            $equipment = new LengthAwarePaginator($items, $all->count(), $perPage, $page, [
+                'path' => $request->url(),
+                'query' => $request->query(),
+            ]);
+        } else {
+            $equipment = Equipment::query()->orderBy($sort, $direction)->orderBy('id')->paginate($perPage)->withQueryString();
+        }
 
         return view('admin.master.equipment', compact('equipment', 'sort', 'direction', 'perPage'));
     }
 
     public function equipmentStore(StoreEquipmentRequest $request): RedirectResponse
     {
-        Equipment::create($request->validated());
+        $data = $request->validated();
+        $data['sort_order'] = (int) Equipment::max('sort_order') + 1;
+        Equipment::create($data);
 
         return back()->with('success', 'Alat berhasil ditambahkan.');
     }
@@ -108,45 +123,5 @@ class AdminMasterController extends Controller
         $operator->delete();
 
         return back()->with('success', 'Operator berhasil dihapus.');
-    }
-
-    public function customerProjectIndex(Request $request): View
-    {
-        $sort = $request->string('sort')->toString();
-        $direction = $request->string('direction')->toString() === 'asc' ? 'asc' : 'desc';
-        $sort = in_array($sort, ['customer_name', 'project_name', 'is_active', 'notes'], true) ? $sort : 'customer_name';
-        $perPage = min(100, max(10, (int) $request->integer('per_page', 20)));
-        $customerProjects = CustomerProject::query()->orderBy($sort, $direction)->orderBy('id')->paginate($perPage)->withQueryString();
-
-        return view('admin.master.customer-projects', [
-            'customerProjects' => $customerProjects,
-            'sort' => $sort,
-            'direction' => $direction,
-            'perPage' => $perPage,
-        ]);
-    }
-
-    public function customerProjectStore(StoreCustomerProjectRequest $request): RedirectResponse
-    {
-        CustomerProject::create($request->validated());
-
-        return back()->with('success', 'Customer / Project berhasil ditambahkan.');
-    }
-
-    public function customerProjectUpdate(UpdateCustomerProjectRequest $request, CustomerProject $customerProject): RedirectResponse
-    {
-        $customerProject->update($request->validated());
-
-        return back()->with('success', 'Customer / Project berhasil diperbarui.');
-    }
-
-    public function customerProjectDestroy(CustomerProject $customerProject): RedirectResponse
-    {
-        if ($customerProject->workLogs()->exists()) {
-            return back()->withErrors(['customer_project' => 'Customer / Project tidak dapat dihapus karena masih dipakai laporan.']);
-        }
-        $customerProject->delete();
-
-        return back()->with('success', 'Customer / Project berhasil dihapus.');
     }
 }

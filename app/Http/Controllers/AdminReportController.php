@@ -4,13 +4,13 @@ namespace App\Http\Controllers;
 
 use App\Exports\WorkLogsExport;
 use App\Http\Requests\UpdateWorkLogRequest;
-use App\Models\CustomerProject;
 use App\Models\Equipment;
 use App\Models\Operator;
 use App\Models\WorkLog;
 use App\Models\WorkLogAudit;
 use App\Services\SqlBackup;
 use App\Services\WorkLogQuery;
+use App\Support\EquipmentCodeSorter;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
@@ -23,26 +23,26 @@ class AdminReportController extends Controller
 {
     public function dashboard(Request $request, WorkLogQuery $query): View
     {
-        $filters = $request->only(['date_from', 'date_to', 'operator_id', 'equipment_id', 'customer_project_id', 'sort', 'direction']);
+        $filters = $request->only(['date_from', 'date_to', 'operator_id', 'equipment_id', 'sort', 'direction']);
         $base = $query->apply(WorkLog::query(), $filters);
-        $tabLogs = (clone $base)->with(['operator', 'equipment', 'customerProject', 'creator', 'editor'])->get();
+        $tabLogs = (clone $base)->with(['operator', 'equipment', 'creator', 'editor'])->get();
         $sort = $filters['sort'] ?? 'work_date';
         $descending = ($filters['direction'] ?? 'desc') !== 'asc';
         $sortKey = match ($sort) {
             'equipment' => 'equipment_id',
-            'customer_project' => 'customer_project_id',
+            'operator' => 'operator_id',
             'work_hours' => 'work_hours',
             default => 'work_date',
         };
-        $operatorTabs = $tabLogs->groupBy('operator_id')->map(function ($logs) use ($sortKey, $descending): array {
+        $equipmentTabs = $tabLogs->groupBy('equipment_id')->map(function ($logs) use ($sortKey, $descending): array {
             $reports = $logs->sortBy($sortKey, SORT_REGULAR, $descending)->values();
 
             return [
-                'operator' => $reports->first()->operator,
+                'equipment' => $reports->first()->equipment,
                 'reports' => $reports,
                 'totalHours' => $reports->sum('work_hours'),
             ];
-        })->sortBy(fn ($tab) => $tab['operator']->name)->values();
+        })->sortBy(fn ($tab) => EquipmentCodeSorter::key($tab['equipment']->code))->values();
         $summary = [
             'hours' => (clone $base)->sum('work_hours'),
             'reports' => (clone $base)->count(),
@@ -51,12 +51,11 @@ class AdminReportController extends Controller
         ];
 
         return view('admin.dashboard', [
-            'operatorTabs' => $operatorTabs,
+            'equipmentTabs' => $equipmentTabs,
             'summary' => $summary,
             'filters' => $filters,
             'operators' => Operator::orderBy('name')->get(),
-            'equipment' => Equipment::orderBy('name')->get(),
-            'customerProjects' => CustomerProject::orderBy('customer_name')->orderBy('project_name')->get(),
+            'equipment' => EquipmentCodeSorter::sortCollection(Equipment::all()),
         ]);
     }
 
@@ -65,8 +64,7 @@ class AdminReportController extends Controller
         return view('admin.reports.edit', [
             'report' => $workLog->load(['operator', 'equipment', 'audits.user']),
             'operators' => Operator::orderBy('name')->get(),
-            'equipment' => Equipment::orderBy('name')->get(),
-            'customerProjects' => CustomerProject::orderBy('customer_name')->orderBy('project_name')->get(),
+            'equipment' => EquipmentCodeSorter::sortCollection(Equipment::all()),
         ]);
     }
 
@@ -74,7 +72,7 @@ class AdminReportController extends Controller
     {
         $data = $request->validated();
         $data['edited_by'] = auth()->id();
-        $old = $workLog->only(['equipment_id', 'operator_id', 'customer_project_id', 'work_date', 'work_hours']);
+        $old = $workLog->only(['equipment_id', 'operator_id', 'work_date', 'work_hours']);
 
         DB::transaction(function () use ($workLog, $data, $old): void {
             $workLog->update($data);
@@ -98,9 +96,17 @@ class AdminReportController extends Controller
 
     public function export(Request $request): BinaryFileResponse
     {
-        $filters = $request->only(['date_from', 'date_to', 'operator_id', 'equipment_id', 'customer_project_id']);
+        $filters = $request->only(['date_from', 'date_to', 'operator_id', 'equipment_id']);
 
         return Excel::download(new WorkLogsExport($filters), 'rekap-laporan.xlsx');
+    }
+
+    public function exportPage(): View
+    {
+        return view('admin.export', [
+            'operators' => Operator::where('is_active', true)->orderBy('name')->get(),
+            'equipment' => EquipmentCodeSorter::sortCollection(Equipment::where('is_active', true)->get()),
+        ]);
     }
 
     public function backup(SqlBackup $backup): StreamedResponse

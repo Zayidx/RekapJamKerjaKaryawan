@@ -13,9 +13,6 @@
     <label class="mt-4 block text-sm font-medium text-neutral-300">Alat<select name="equipment_id" required class="mt-2 w-full rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5 text-neutral-100">
             @foreach($equipment as $item)<option value="{{ $item->id }}" @selected(old('equipment_id', $report?->equipment_id) == $item->id)>{{ $item->code }} - {{ $item->name }}</option>@endforeach
         </select></label>
-    <label class="mt-4 block text-sm font-medium text-neutral-300">Customer / Project<select name="customer_project_id" required class="mt-2 w-full rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5 text-neutral-100">
-            @foreach($customerProjects as $item)<option value="{{ $item->id }}" @selected(old('customer_project_id', $report?->customer_project_id) == $item->id)>{{ $item->label }}</option>@endforeach
-        </select></label>
     <label class="mt-4 block text-sm font-medium text-neutral-300">Operator<input type="text" value="{{ $operator->name }}" disabled class="mt-2 w-full rounded-md border border-neutral-800 bg-neutral-950 px-3 py-2.5 text-neutral-500"></label>
     <button type="submit" class="mt-6 w-full rounded-md bg-amber-500 px-4 py-3 text-sm font-semibold text-neutral-950 hover:bg-amber-400">Simpan Laporan</button>
 </form>

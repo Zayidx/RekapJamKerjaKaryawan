@@ -2,7 +2,6 @@
 
 namespace Database\Seeders;
 
-use App\Models\CustomerProject;
 use App\Models\Equipment;
 use App\Models\Operator;
 use App\Models\User;
@@ -22,7 +21,6 @@ class DatabaseSeeder extends Seeder
         $this->seedAdmin();
         $this->seedEquipment();
         $this->seedOperators();
-        $this->seedCustomerProjects();
     }
 
     private function seedAdmin(): void
@@ -41,26 +39,26 @@ class DatabaseSeeder extends Seeder
     private function seedEquipment(): void
     {
         $names = [
-            'EXCAVATOR KOBELCO SK130 A-21',
-            'EXCAVATOR KOBELCO SK130L-8 - A31',
-            'EXCAVATOR KOBELCO SK200 - A03',
-            'EXCAVATOR KOBELCO SK200 - A05',
-            'EXCAVATOR KOBELCO SK200 - A15',
-            'EXCAVATOR KOBELCO SK200 - A19',
-            'EXCAVATOR KOBELCO SK200 - A25',
-            'EXCAVATOR KOBELCO SK200 - A29',
-            'EXCAVATOR KOBELCO SK200 - A35',
-            'EXCAVATOR KOBELCO SK200 - A39',
-            'EXCAVATOR KOBELCO SK200 - A41',
-            'EXCAVATOR KOBELCO SK200 - A45',
-            'EXCAVATOR KOBELCO SK200 - A46',
-            'EXCAVATOR KOBELCO SK200 A-07',
-            'EXCAVATOR SANY SY215C A-27',
-            'EXCAVATOR SANY55 A-11',
-            'EXCAVATOR SANY55 A-13',
-            'EXCAVATOR SANY55 A-23',
-            'EXCAVATOR SANY75 A-09',
-            'EXCAVATOR XCMG A-17',
+            'KOBELCO SK130 A-21',
+            'KOBELCO SK130L-8 - A31',
+            'KOBELCO SK200 - A03',
+            'KOBELCO SK200 - A05',
+            'KOBELCO SK200 - A15',
+            'KOBELCO SK200 - A19',
+            'KOBELCO SK200 - A25',
+            'KOBELCO SK200 - A29',
+            'KOBELCO SK200 - A35',
+            'KOBELCO SK200 - A39',
+            'KOBELCO SK200 - A41',
+            'KOBELCO SK200 - A45',
+            'KOBELCO SK200 - A46',
+            'KOBELCO SK200 A-07',
+            'SANY SY215C A-27',
+            'SANY55 A-11',
+            'SANY55 A-13',
+            'SANY55 A-23',
+            'SANY75 A-09',
+            'XCMG A-17',
             'SANY SY75 A-43',
             'SUMITOMO SH210f - A37',
             'VIBRO SV525D A-33',
@@ -71,7 +69,7 @@ class DatabaseSeeder extends Seeder
             $code = $this->equipmentCode($name, $index);
             Equipment::updateOrCreate(
                 ['code' => $code],
-                ['name' => $name, 'is_active' => true, 'notes' => null],
+                ['name' => $name, 'sort_order' => $index + 1, 'is_active' => true, 'notes' => null],
             );
         }
     }
@@ -138,55 +136,5 @@ class DatabaseSeeder extends Seeder
                 ],
             );
         }
-    }
-
-    private function seedCustomerProjects(): void
-    {
-        $values = [
-            'BAPAK CANDRA-ANGGADITA',
-            'BBPK. SUHARDI-KIIC',
-            'CV. KUBE USAHA MANDIRI- JL.BARU',
-            'H. ATING-GEMPOL JL. MIRING',
-            'PAK ABAY-TELUKJAMBE BARAT',
-            'PAK AMAN-CIBITUNG',
-            'PAK AMAN-SURYACIPTA',
-            'PAK FEBY- ADIARSA',
-            'PAK HAGY PERMANA-DAWUAN',
-            'PAK HALDAN-GEMPOL BANYUSARI',
-            'PAK IWAN SIMATUPANG-KOSAMBI CURUG',
-            'PAK IWAN SIMATUPANG-WALAHAR',
-            'PAK JHON-PURWADANA',
-            'PAK MIFTAH-DELTAMAS',
-            'PAK MIFTAH-TUPAREV',
-            'PAK OKY CANDRA-KIIC',
-            'PAK OKY CHANDRA-DELTAMAS',
-            'PAK UTE-SURYACIPTA',
-            'PAK YUSUF-BADAMI',
-            'PT. ENGGAL FAMILY',
-            'PT. ENGGAL FAMILY-DELTAMAS',
-            'PT. ENGGAL FAMILY-SAN DIEOGO',
-            'SAMWAN-KIICJKT13',
-        ];
-
-        foreach ($values as $value) {
-            [$customer, $project] = $this->splitCustomerProject($value);
-            CustomerProject::updateOrCreate(
-                ['customer_name' => $customer, 'project_name' => $project],
-                ['is_active' => true, 'notes' => null],
-            );
-        }
-    }
-
-    private function splitCustomerProject(string $value): array
-    {
-        $position = strrpos($value, '-');
-        if ($position === false) {
-            return [trim($value), '-'];
-        }
-
-        return [
-            trim(substr($value, 0, $position)),
-            trim(substr($value, $position + 1)),
-        ];
     }
 }

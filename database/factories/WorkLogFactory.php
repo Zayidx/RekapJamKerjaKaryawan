@@ -2,7 +2,6 @@
 
 namespace Database\Factories;
 
-use App\Models\CustomerProject;
 use App\Models\Equipment;
 use App\Models\Operator;
 use App\Models\User;
@@ -17,7 +16,6 @@ class WorkLogFactory extends Factory
         return [
             'equipment_id' => Equipment::factory(),
             'operator_id' => Operator::factory(),
-            'customer_project_id' => CustomerProject::factory(),
             'work_date' => fake()->dateTimeBetween('-30 days', 'now')->format('Y-m-d'),
             'work_hours' => fake()->numberBetween(1, 12),
             'created_by' => User::factory(),

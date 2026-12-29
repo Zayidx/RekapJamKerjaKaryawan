@@ -25,6 +25,7 @@ Route::middleware(['auth', 'role:admin'])->prefix('admin')->name('admin.')->grou
     Route::get('/reports/{workLog}/edit', [AdminReportController::class, 'edit'])->name('reports.edit');
     Route::put('/reports/{workLog}', [AdminReportController::class, 'update'])->name('reports.update');
     Route::get('/export', [AdminReportController::class, 'export'])->name('export');
+    Route::get('/export-excel', [AdminReportController::class, 'exportPage'])->name('export-page');
     Route::get('/backup', [AdminReportController::class, 'backup'])->name('backup');
     Route::get('/equipment', [AdminMasterController::class, 'equipmentIndex'])->name('equipment.index');
     Route::post('/equipment', [AdminMasterController::class, 'equipmentStore'])->name('equipment.store');
@@ -34,8 +35,4 @@ Route::middleware(['auth', 'role:admin'])->prefix('admin')->name('admin.')->grou
     Route::post('/operators', [AdminMasterController::class, 'operatorStore'])->name('operators.store');
     Route::put('/operators/{operator}', [AdminMasterController::class, 'operatorUpdate'])->name('operators.update');
     Route::delete('/operators/{operator}', [AdminMasterController::class, 'operatorDestroy'])->name('operators.destroy');
-    Route::get('/customer-projects', [AdminMasterController::class, 'customerProjectIndex'])->name('customer-projects.index');
-    Route::post('/customer-projects', [AdminMasterController::class, 'customerProjectStore'])->name('customer-projects.store');
-    Route::put('/customer-projects/{customerProject}', [AdminMasterController::class, 'customerProjectUpdate'])->name('customer-projects.update');
-    Route::delete('/customer-projects/{customerProject}', [AdminMasterController::class, 'customerProjectDestroy'])->name('customer-projects.destroy');
 });

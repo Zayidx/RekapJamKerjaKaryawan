@@ -13,8 +13,7 @@ class WorkLogQuery
             ->when($filters['date_to'] ?? null, fn ($q, $date) => $q->whereDate('work_date', '<=', $date))
             ->when($filters['operator_id'] ?? null, fn ($q, $id) => $q->where('operator_id', $id))
             ->when($filters['equipment_id'] ?? null, fn ($q, $id) => $q->where('equipment_id', $id))
-            ->when($filters['customer_project_id'] ?? null, fn ($q, $id) => $q->where('customer_project_id', $id))
-            ->with(['operator', 'equipment', 'customerProject', 'creator', 'editor']);
+            ->with(['operator', 'equipment', 'creator', 'editor']);
     }
 
     public function sorted(Builder $query, array $filters): Builder
@@ -25,7 +24,6 @@ class WorkLogQuery
             'work_date' => 'work_date',
             'operator' => 'operator_id',
             'equipment' => 'equipment_id',
-            'customer_project' => 'customer_project_id',
             'work_hours' => 'work_hours',
         ];
         $column = $columns[$sort] ?? 'work_date';

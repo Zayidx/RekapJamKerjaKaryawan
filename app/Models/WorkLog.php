@@ -12,7 +12,7 @@ class WorkLog extends Model
     use HasFactory;
 
     protected $fillable = [
-        'equipment_id', 'operator_id', 'customer_project_id', 'work_date',
+        'equipment_id', 'operator_id', 'work_date',
         'work_hours', 'created_by', 'edited_by',
     ];
 
@@ -32,11 +32,6 @@ class WorkLog extends Model
     public function operator(): BelongsTo
     {
         return $this->belongsTo(Operator::class);
-    }
-
-    public function customerProject(): BelongsTo
-    {
-        return $this->belongsTo(CustomerProject::class);
     }
 
     public function creator(): BelongsTo

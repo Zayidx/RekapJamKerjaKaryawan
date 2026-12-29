@@ -12,6 +12,7 @@ class EquipmentFactory extends Factory
     {
         return [
             'code' => fake()->unique()->bothify('EQ-###'),
+            'sort_order' => fake()->unique()->numberBetween(1, 9999),
             'name' => fake()->word(),
             'is_active' => true,
             'notes' => null,

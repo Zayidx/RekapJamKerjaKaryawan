@@ -4,10 +4,10 @@ namespace App\Http\Controllers;
 
 use App\Http\Requests\StoreWorkLogRequest;
 use App\Http\Requests\UpdateWorkLogRequest;
-use App\Models\CustomerProject;
 use App\Models\Equipment;
 use App\Models\Operator;
 use App\Models\WorkLog;
+use App\Support\EquipmentCodeSorter;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Support\Facades\Gate;
 use Illuminate\Validation\ValidationException;
@@ -46,8 +46,7 @@ class OperatorReportController extends Controller
         return view('operator.reports.form', [
             'operator' => $operator,
             'operators' => Operator::query()->where('is_active', true)->orderBy('name')->get(),
-            'equipment' => Equipment::query()->where('is_active', true)->orderBy('name')->get(),
-            'customerProjects' => CustomerProject::query()->where('is_active', true)->orderBy('customer_name')->orderBy('project_name')->get(),
+            'equipment' => EquipmentCodeSorter::sortCollection(Equipment::query()->where('is_active', true)->get()),
             'report' => null,
         ]);
     }
@@ -77,8 +76,7 @@ class OperatorReportController extends Controller
         return view('operator.reports.form', [
             'operator' => $operator,
             'operators' => Operator::query()->where('is_active', true)->orderBy('name')->get(),
-            'equipment' => Equipment::query()->where('is_active', true)->orderBy('name')->get(),
-            'customerProjects' => CustomerProject::query()->where('is_active', true)->orderBy('customer_name')->orderBy('project_name')->get(),
+            'equipment' => EquipmentCodeSorter::sortCollection(Equipment::query()->where('is_active', true)->get()),
             'report' => $workLog,
         ]);
     }

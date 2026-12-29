@@ -2,12 +2,13 @@
 
 namespace Tests\Feature;
 
-use App\Exports\OperatorWorkLogSheet;
+use App\Exports\EquipmentWorkLogSheet;
 use App\Exports\WorkLogsExport;
 use App\Models\Equipment;
 use App\Models\Operator;
 use App\Models\User;
 use App\Models\WorkLog;
+use App\Support\EquipmentCodeSorter;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Maatwebsite\Excel\Concerns\Export;
 use Tests\TestCase;
@@ -16,14 +17,15 @@ class WorkLogsExportTest extends TestCase
 {
     use RefreshDatabase;
 
-    public function test_export_creates_one_sheet_per_operator_without_photo_columns(): void
+    public function test_export_creates_one_sheet_per_equipment_without_customer_project(): void
     {
         $firstOperator = $this->createOperator('Operator A');
         $secondOperator = $this->createOperator('Operator B');
         $equipment = Equipment::factory()->create();
+        $secondEquipment = Equipment::factory()->create();
         WorkLog::factory()->create([
             'operator_id' => $firstOperator->id,
-            'equipment_id' => $equipment->id,
+            'equipment_id' => $secondEquipment->id,
             'created_by' => $firstOperator->user_id,
         ]);
         WorkLog::factory()->create([
@@ -35,12 +37,14 @@ class WorkLogsExportTest extends TestCase
         $sheets = [...(new WorkLogsExport([]))->sheets()];
 
         $this->assertCount(2, $sheets);
-        $this->assertContainsOnlyInstancesOf(OperatorWorkLogSheet::class, $sheets);
+        $this->assertContainsOnlyInstancesOf(EquipmentWorkLogSheet::class, $sheets);
+        $this->assertContains($equipment->code, array_map(fn ($sheet) => $sheet->title(), $sheets));
+        $this->assertContains($secondEquipment->code, array_map(fn ($sheet) => $sheet->title(), $sheets));
         $this->assertInstanceOf(Export::class, new WorkLogsExport([]));
         $header = $sheets[0]->array()[3];
-        $this->assertSame(['Tanggal', 'Operator', 'Alat', 'Customer / Project', 'Jam Kerja', 'Dibuat Oleh', 'Diperbarui Oleh'], $header);
+        $this->assertSame(['Tanggal', 'Operator', 'Alat', 'Jam Kerja', 'Dibuat Oleh', 'Diperbarui Oleh'], $header);
         $this->assertNotContains('Foto Laporan', $header);
-        $this->assertNotContains('Catatan Path Foto', $header);
+        $this->assertNotContains('Customer / Project', $header);
     }
 
     public function test_admin_can_download_excel_export(): void
@@ -51,6 +55,13 @@ class WorkLogsExportTest extends TestCase
             ->get(route('admin.export'))
             ->assertOk()
             ->assertDownload('rekap-laporan.xlsx');
+    }
+
+    public function test_equipment_code_natural_sort_uses_numeric_suffix(): void
+    {
+        $this->assertLessThan(0, strcmp(EquipmentCodeSorter::key('A-03'), EquipmentCodeSorter::key('A-05')));
+        $this->assertLessThan(0, strcmp(EquipmentCodeSorter::key('A-45'), EquipmentCodeSorter::key('A46')));
+        $this->assertLessThan(0, strcmp(EquipmentCodeSorter::key('A-21'), EquipmentCodeSorter::key('A31')));
     }
 
     private function createOperator(string $name): Operator

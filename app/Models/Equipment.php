@@ -10,11 +10,11 @@ class Equipment extends Model
 {
     use HasFactory;
 
-    protected $fillable = ['code', 'name', 'is_active', 'notes'];
+    protected $fillable = ['code', 'sort_order', 'name', 'is_active', 'notes'];
 
     protected function casts(): array
     {
-        return ['is_active' => 'boolean'];
+        return ['is_active' => 'boolean', 'sort_order' => 'integer'];
     }
 
     public function workLogs(): HasMany

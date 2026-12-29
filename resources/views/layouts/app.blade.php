@@ -29,8 +29,7 @@
                     <a href="{{ route('admin.dashboard') }}" class="block rounded-md px-3 py-2.5 text-sm text-neutral-300 hover:bg-neutral-800 hover:text-white">Dashboard Rekap</a>
                     <a href="{{ route('admin.equipment.index') }}" class="block rounded-md px-3 py-2.5 text-sm text-neutral-300 hover:bg-neutral-800 hover:text-white">CRUD Alat</a>
                     <a href="{{ route('admin.operators.index') }}" class="block rounded-md px-3 py-2.5 text-sm text-neutral-300 hover:bg-neutral-800 hover:text-white">CRUD Operator</a>
-                    <a href="{{ route('admin.customer-projects.index') }}" class="block rounded-md px-3 py-2.5 text-sm text-neutral-300 hover:bg-neutral-800 hover:text-white">Customer / Project</a>
-                    <a href="{{ route('admin.export') }}" class="block rounded-md px-3 py-2.5 text-sm text-neutral-300 hover:bg-neutral-800 hover:text-white">Export Excel</a>
+                    <a href="{{ route('admin.export-page') }}" class="block rounded-md px-3 py-2.5 text-sm text-neutral-300 hover:bg-neutral-800 hover:text-white">Export Excel</a>
                 </nav>
                 <form method="POST" action="{{ route('logout') }}" class="border-t border-neutral-800 p-3">@csrf
                     <button type="submit" class="w-full rounded-md border border-neutral-700 px-3 py-2 text-sm text-neutral-400 hover:border-red-800 hover:text-red-400">Keluar</button>
@@ -46,8 +45,7 @@
                         <a href="{{ route('admin.dashboard') }}" class="rounded-md border border-neutral-700 px-3 py-2 text-center text-xs text-neutral-300">Dashboard</a>
                         <a href="{{ route('admin.equipment.index') }}" class="rounded-md border border-neutral-700 px-3 py-2 text-center text-xs text-neutral-300">Alat</a>
                         <a href="{{ route('admin.operators.index') }}" class="rounded-md border border-neutral-700 px-3 py-2 text-center text-xs text-neutral-300">Operator</a>
-                        <a href="{{ route('admin.customer-projects.index') }}" class="rounded-md border border-neutral-700 px-3 py-2 text-center text-xs text-neutral-300">Customer / Project</a>
-                        <a href="{{ route('admin.export') }}" class="rounded-md border border-neutral-700 px-3 py-2 text-center text-xs text-neutral-300">Export Excel</a>
+                        <a href="{{ route('admin.export-page') }}" class="rounded-md border border-neutral-700 px-3 py-2 text-center text-xs text-neutral-300">Export Excel</a>
                         <form method="POST" action="{{ route('logout') }}">@csrf<button type="submit" class="w-full rounded-md border border-red-900 px-3 py-2 text-xs text-red-400">Keluar</button></form>
                     </div>
                 </nav>
