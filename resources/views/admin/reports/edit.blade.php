@@ -1,17 +1,21 @@
 @extends('layouts.app')
 @section('content')
-<h1>Edit / Koreksi Laporan</h1>
-<form method="POST" action="{{ route('admin.reports.update', $report) }}">
-    @csrf @method('PUT')
-    <label>Operator <select name="operator_id">@foreach($operators as $operator)<option value="{{ $operator->id }}" @selected($report->operator_id == $operator->id)>{{ $operator->name }}</option>@endforeach</select></label><br>
-    <label>Alat <select name="equipment_id">@foreach($equipment as $item)<option value="{{ $item->id }}" @selected($report->equipment_id == $item->id)>{{ $item->name }}</option>@endforeach</select></label><br>
-    <label>Customer / Project <select name="customer_project_id">@foreach($customerProjects as $item)<option value="{{ $item->id }}" @selected(old('customer_project_id', $report->customer_project_id) == $item->id)>{{ $item->label }}</option>@endforeach</select></label><br>
-    <label>Tanggal <input type="date" name="work_date" value="{{ old('work_date', $report->work_date->format('Y-m-d')) }}" required></label><br>
-    <label>Jam <input type="number" step="1" min="1" max="24" name="work_hours" value="{{ old('work_hours', \App\Support\HoursFormatter::format($report->work_hours)) }}" required></label><br>
-    <button>Simpan & Audit</button>
-</form>
-<h2>Audit Log</h2>
-<table border="1" cellpadding="5"><tr><th>Waktu</th><th>User</th><th>Field</th><th>Lama</th><th>Baru</th></tr>
-@foreach($report->audits as $audit)<tr><td>{{ $audit->changed_at }}</td><td>{{ $audit->user->name }}</td><td>{{ $audit->field }}</td><td>{{ $audit->old_value }}</td><td>{{ $audit->new_value }}</td></tr>@endforeach
-</table>
+<div class="mx-auto max-w-5xl p-4 md:p-6">
+    <div class="mb-6"><p class="text-xs uppercase tracking-widest text-amber-500">Admin</p><h1 class="text-2xl font-semibold tracking-tight">Edit / Koreksi Laporan</h1></div>
+    <form method="POST" action="{{ route('admin.reports.update', $report) }}" class="rounded-lg border border-neutral-800 bg-neutral-900 p-4 md:p-6">
+        @csrf @method('PUT')
+        <div class="grid gap-4 md:grid-cols-2">
+            <label class="text-sm font-medium text-neutral-300">Operator<select name="operator_id" class="mt-2 w-full rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5">@foreach($operators as $operator)<option value="{{ $operator->id }}" @selected($report->operator_id == $operator->id)>{{ $operator->name }}</option>@endforeach</select></label>
+            <label class="text-sm font-medium text-neutral-300">Alat<select name="equipment_id" class="mt-2 w-full rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5">@foreach($equipment as $item)<option value="{{ $item->id }}" @selected($report->equipment_id == $item->id)>{{ $item->name }}</option>@endforeach</select></label>
+            <label class="text-sm font-medium text-neutral-300 md:col-span-2">Customer / Project<select name="customer_project_id" class="mt-2 w-full rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5">@foreach($customerProjects as $item)<option value="{{ $item->id }}" @selected(old('customer_project_id', $report->customer_project_id) == $item->id)>{{ $item->label }}</option>@endforeach</select></label>
+            <label class="text-sm font-medium text-neutral-300">Tanggal<input type="date" name="work_date" value="{{ old('work_date', $report->work_date->format('Y-m-d')) }}" required class="mt-2 w-full rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5 tabular-nums"></label>
+            <label class="text-sm font-medium text-neutral-300">Jam Kerja<input type="number" step="1" min="1" max="24" name="work_hours" value="{{ old('work_hours', \App\Support\HoursFormatter::format($report->work_hours)) }}" required class="mt-2 w-full rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5 tabular-nums"></label>
+        </div>
+        <button class="mt-6 rounded-md bg-amber-500 px-4 py-3 text-sm font-semibold text-neutral-950 hover:bg-amber-400">Simpan & Audit</button>
+    </form>
+    <div class="mt-6 rounded-lg border border-neutral-800">
+        <h2 class="border-b border-neutral-800 px-4 py-3 text-lg font-semibold">Audit Log</h2>
+        <div class="overflow-x-auto"><table class="min-w-full text-sm"><thead class="bg-neutral-900 text-xs uppercase text-neutral-400"><tr><th class="px-3 py-3 text-left">Waktu</th><th class="px-3 py-3 text-left">User</th><th class="px-3 py-3 text-left">Field</th><th class="px-3 py-3 text-left">Lama</th><th class="px-3 py-3 text-left">Baru</th></tr></thead><tbody class="divide-y divide-neutral-800">@foreach($report->audits as $audit)<tr><td class="px-3 py-3 tabular-nums">{{ $audit->changed_at }}</td><td class="px-3 py-3">{{ $audit->user->name }}</td><td class="px-3 py-3">{{ $audit->field }}</td><td class="px-3 py-3">{{ $audit->old_value }}</td><td class="px-3 py-3">{{ $audit->new_value }}</td></tr>@endforeach</tbody></table></div>
+    </div>
+</div>
 @endsection

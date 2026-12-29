@@ -2,10 +2,11 @@
 
 namespace App\Exports;
 
+use Maatwebsite\Excel\Concerns\Export;
 use Maatwebsite\Excel\Concerns\FromArray;
 use Maatwebsite\Excel\Concerns\WithTitle;
 
-class EmptyWorkLogSheet implements FromArray, WithTitle
+class EmptyWorkLogSheet implements Export, FromArray, WithTitle
 {
     public function array(): array
     {

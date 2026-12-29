@@ -3,6 +3,7 @@
 namespace App\Exports;
 
 use App\Models\Operator;
+use Maatwebsite\Excel\Concerns\Export;
 use Maatwebsite\Excel\Concerns\FromArray;
 use Maatwebsite\Excel\Concerns\WithColumnWidths;
 use Maatwebsite\Excel\Concerns\WithEvents;
@@ -14,7 +15,7 @@ use PhpOffice\PhpSpreadsheet\Style\Border;
 use PhpOffice\PhpSpreadsheet\Style\Fill;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 
-class OperatorWorkLogSheet implements FromArray, WithColumnWidths, WithEvents, WithStyles, WithTitle
+class OperatorWorkLogSheet implements Export, FromArray, WithColumnWidths, WithEvents, WithStyles, WithTitle
 {
     private int $totalRow = 5;
 

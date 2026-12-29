@@ -1,17 +1,23 @@
 @extends('layouts.app')
 @section('content')
-<h1>Master Alat</h1>
-<h2>Tambah</h2>
-<form method="POST" action="{{ route('admin.equipment.store') }}">@csrf
-<label>Kode <input name="code" required></label><label>Nama <input name="name" required></label>
-<label>Status <select name="is_active"><option value="1">Aktif</option><option value="0">Nonaktif</option></select></label>
-<label>Catatan <input name="notes"></label><button>Tambah</button></form>
-<table border="1" cellpadding="5"><tr><th>Kode</th><th>Nama</th><th>Status</th><th>Catatan</th><th>Edit</th><th>Hapus</th></tr>
-@foreach($equipment as $item)<tr>
-<form method="POST" action="{{ route('admin.equipment.update', $item) }}">@csrf @method('PUT')
-<td><input name="code" value="{{ $item->code }}"></td><td><input name="name" value="{{ $item->name }}"></td>
-<td><select name="is_active"><option value="1" @selected($item->is_active)>Aktif</option><option value="0" @selected(! $item->is_active)>Nonaktif</option></select></td>
-<td><input name="notes" value="{{ $item->notes }}"></td><td><button>Update</button></td></form>
-<td><form method="POST" action="{{ route('admin.equipment.destroy', $item) }}">@csrf @method('DELETE')<button>Hapus</button></form></td>
-</tr>@endforeach</table>{{ $equipment->links() }}
+<div class="mx-auto max-w-[1440px] p-4 md:p-6">
+<div class="mb-6"><p class="text-xs uppercase tracking-widest text-amber-500">Admin</p><h1 class="text-2xl font-semibold">Master Alat</h1></div>
+<form method="POST" action="{{ route('admin.equipment.store') }}" class="rounded-lg border border-neutral-800 bg-neutral-900 p-4">@csrf<div class="grid gap-3 md:grid-cols-5"><input name="code" required placeholder="Kode" class="rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5"><input name="name" required placeholder="Nama alat" class="rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5"><select name="is_active" class="rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5"><option value="1">Aktif</option><option value="0">Nonaktif</option></select><input name="notes" placeholder="Catatan" class="rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5"><button class="rounded-md bg-amber-500 px-4 py-2.5 font-semibold text-neutral-950">Tambah</button></div></form>
+<div class="mt-4 flex items-center justify-between gap-3">
+    <p class="text-sm text-neutral-400">Urutkan dengan klik header tabel.</p>
+    <form method="GET" class="flex items-center gap-2 text-sm text-neutral-400">
+        <input type="hidden" name="sort" value="{{ $sort }}"><input type="hidden" name="direction" value="{{ $direction }}">
+        <label>Per halaman<select name="per_page" onchange="this.form.submit()" class="ml-2 rounded-md border border-neutral-700 bg-neutral-950 px-2 py-1.5 tabular-nums"><option value="10" @selected($perPage == 10)>10</option><option value="20" @selected($perPage == 20)>20</option><option value="50" @selected($perPage == 50)>50</option><option value="100" @selected($perPage == 100)>100</option></select></label>
+    </form>
+</div>
+@foreach($equipment as $item)<form id="equipment-update-{{ $item->id }}" method="POST" action="{{ route('admin.equipment.update', $item) }}">@csrf @method('PUT')</form>@endforeach
+<div class="mt-3 overflow-x-auto rounded-lg border border-neutral-800"><table class="min-w-full text-sm"><thead class="bg-neutral-900 text-xs uppercase text-neutral-400"><tr>
+@php($nextDirection = $direction === 'asc' ? 'desc' : 'asc')
+<th class="px-3 py-3 text-left"><a href="{{ route('admin.equipment.index', ['sort'=>'code','direction'=>$sort==='code'?$nextDirection:'asc','per_page'=>$perPage]) }}" class="{{ $sort==='code'?'text-amber-400':'hover:text-neutral-200' }}">Kode {{ $sort==='code'?($direction==='asc'?'↑':'↓'):'' }}</a></th>
+<th class="px-3 py-3 text-left"><a href="{{ route('admin.equipment.index', ['sort'=>'name','direction'=>$sort==='name'?$nextDirection:'asc','per_page'=>$perPage]) }}" class="{{ $sort==='name'?'text-amber-400':'hover:text-neutral-200' }}">Nama {{ $sort==='name'?($direction==='asc'?'↑':'↓'):'' }}</a></th>
+<th class="px-3 py-3 text-left"><a href="{{ route('admin.equipment.index', ['sort'=>'is_active','direction'=>$sort==='is_active'?$nextDirection:'asc','per_page'=>$perPage]) }}" class="{{ $sort==='is_active'?'text-amber-400':'hover:text-neutral-200' }}">Status {{ $sort==='is_active'?($direction==='asc'?'↑':'↓'):'' }}</a></th>
+<th class="px-3 py-3 text-left"><a href="{{ route('admin.equipment.index', ['sort'=>'notes','direction'=>$sort==='notes'?$nextDirection:'asc','per_page'=>$perPage]) }}" class="{{ $sort==='notes'?'text-amber-400':'hover:text-neutral-200' }}">Catatan {{ $sort==='notes'?($direction==='asc'?'↑':'↓'):'' }}</a></th>
+<th class="px-3 py-3 text-left">Aksi</th></tr></thead><tbody class="divide-y divide-neutral-800">@foreach($equipment as $item)<tr><td class="px-3 py-3"><input form="equipment-update-{{ $item->id }}" name="code" value="{{ $item->code }}" class="w-full rounded border border-neutral-700 bg-neutral-950 px-2 py-1.5"></td><td class="px-3 py-3"><input form="equipment-update-{{ $item->id }}" name="name" value="{{ $item->name }}" class="w-full rounded border border-neutral-700 bg-neutral-950 px-2 py-1.5"></td><td class="px-3 py-3"><select form="equipment-update-{{ $item->id }}" name="is_active" class="rounded border border-neutral-700 bg-neutral-950 px-2 py-1.5"><option value="1" @selected($item->is_active)>Aktif</option><option value="0" @selected(! $item->is_active)>Nonaktif</option></select></td><td class="px-3 py-3"><input form="equipment-update-{{ $item->id }}" name="notes" value="{{ $item->notes }}" class="w-full rounded border border-neutral-700 bg-neutral-950 px-2 py-1.5"></td><td class="px-3 py-3"><button form="equipment-update-{{ $item->id }}" class="text-amber-400">Update</button></td><td class="px-3 py-3"><form method="POST" action="{{ route('admin.equipment.destroy', $item) }}" onsubmit="return confirm('Hapus alat {{ $item->name }}?')">@csrf @method('DELETE')<button class="text-red-400">Hapus</button></form></td></tr>@endforeach</tbody></table></div>
+<div class="mt-4 border-t border-neutral-800 pt-4 text-sm text-neutral-400"><p class="tabular-nums">Menampilkan {{ $equipment->firstItem() ?? 0 }}–{{ $equipment->lastItem() ?? 0 }} dari {{ $equipment->total() }} data</p><div class="mt-3">{{ $equipment->onEachSide(1)->links() }}</div></div>
+</div>
 @endsection

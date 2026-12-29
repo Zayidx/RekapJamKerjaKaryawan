@@ -9,6 +9,7 @@ use App\Models\Operator;
 use App\Models\User;
 use App\Models\WorkLog;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Maatwebsite\Excel\Concerns\Export;
 use Tests\TestCase;
 
 class WorkLogsExportTest extends TestCase
@@ -35,10 +36,21 @@ class WorkLogsExportTest extends TestCase
 
         $this->assertCount(2, $sheets);
         $this->assertContainsOnlyInstancesOf(OperatorWorkLogSheet::class, $sheets);
+        $this->assertInstanceOf(Export::class, new WorkLogsExport([]));
         $header = $sheets[0]->array()[3];
         $this->assertSame(['Tanggal', 'Operator', 'Alat', 'Customer / Project', 'Jam Kerja', 'Dibuat Oleh', 'Diperbarui Oleh'], $header);
         $this->assertNotContains('Foto Laporan', $header);
         $this->assertNotContains('Catatan Path Foto', $header);
+    }
+
+    public function test_admin_can_download_excel_export(): void
+    {
+        $admin = User::factory()->create(['role' => 'admin']);
+
+        $this->actingAs($admin)
+            ->get(route('admin.export'))
+            ->assertOk()
+            ->assertDownload('rekap-laporan.xlsx');
     }
 
     private function createOperator(string $name): Operator

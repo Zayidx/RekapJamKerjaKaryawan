@@ -1,17 +1,25 @@
 @extends('layouts.app')
 @section('content')
-<h1>Riwayat Laporan Saya</h1>
-<table border="1" cellpadding="5">
+<div class="mx-auto max-w-5xl p-4 md:p-6">
+<div class="mb-6"><p class="text-xs uppercase tracking-widest text-amber-500">Operator</p><h1 class="mt-1 text-2xl font-semibold tracking-tight">Riwayat Saya</h1></div>
+<div class="overflow-x-auto rounded-lg border border-neutral-800">
+<table class="min-w-full text-sm">
+<thead class="bg-neutral-900 text-xs uppercase tracking-wide text-neutral-400"><tr>
     <tr><th>Tanggal</th><th>Alat</th><th>Customer / Project</th><th>Jam</th><th>Aksi</th></tr>
     @foreach($reports as $report)
-        <tr>
-            <td>{{ $report->work_date->format('d-m-Y') }}</td>
-            <td>{{ $report->equipment->name }}</td>
-            <td>{{ $report->customerProject->label }}</td>
-            <td>{{ \App\Support\HoursFormatter::format($report->work_hours) }}</td>
-            <td><a href="{{ route('operator.reports.edit', $report) }}">Edit</a></td>
+        <tr class="border-t border-neutral-800 hover:bg-neutral-900">
+            <td class="px-3 py-3 tabular-nums">{{ $report->work_date->format('d-m-Y') }}</td>
+            <td class="px-3 py-3">{{ $report->equipment->name }}</td>
+            <td class="px-3 py-3">{{ $report->customerProject->label }}</td>
+            <td class="px-3 py-3 text-right tabular-nums">{{ \App\Support\HoursFormatter::format($report->work_hours) }}</td>
+            <td class="px-3 py-3 text-right"><a href="{{ route('operator.reports.edit', $report) }}" class="text-amber-400 hover:text-amber-300">Edit</a></td>
         </tr>
     @endforeach
 </table>
-{{ $reports->links() }}
+</div>
+<div class="mt-4 border-t border-neutral-800 pt-4 text-sm text-neutral-400">
+    <p class="tabular-nums">Menampilkan {{ $reports->firstItem() ?? 0 }}–{{ $reports->lastItem() ?? 0 }} dari {{ $reports->total() }} data</p>
+    <div class="mt-3">{{ $reports->onEachSide(1)->links() }}</div>
+</div>
+</div>
 @endsection

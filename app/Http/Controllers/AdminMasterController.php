@@ -13,15 +13,22 @@ use App\Models\Equipment;
 use App\Models\Operator;
 use App\Models\User;
 use Illuminate\Http\RedirectResponse;
+use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\View\View;
 
 class AdminMasterController extends Controller
 {
-    public function equipmentIndex(): View
+    public function equipmentIndex(Request $request): View
     {
-        return view('admin.master.equipment', ['equipment' => Equipment::orderBy('name')->paginate(20)]);
+        $sort = $request->string('sort')->toString();
+        $direction = $request->string('direction')->toString() === 'asc' ? 'asc' : 'desc';
+        $sort = in_array($sort, ['code', 'name', 'is_active', 'notes'], true) ? $sort : 'name';
+        $perPage = min(100, max(10, (int) $request->integer('per_page', 20)));
+        $equipment = Equipment::query()->orderBy($sort, $direction)->orderBy('id')->paginate($perPage)->withQueryString();
+
+        return view('admin.master.equipment', compact('equipment', 'sort', 'direction', 'perPage'));
     }
 
     public function equipmentStore(StoreEquipmentRequest $request): RedirectResponse
@@ -45,9 +52,15 @@ class AdminMasterController extends Controller
         return back()->with('success', 'Alat berhasil dihapus.');
     }
 
-    public function operatorIndex(): View
+    public function operatorIndex(Request $request): View
     {
-        return view('admin.master.operators', ['operators' => Operator::with('user')->orderBy('name')->paginate(20)]);
+        $sort = $request->string('sort')->toString();
+        $direction = $request->string('direction')->toString() === 'asc' ? 'asc' : 'desc';
+        $sort = in_array($sort, ['name', 'nip', 'contact', 'is_active'], true) ? $sort : 'name';
+        $perPage = min(100, max(10, (int) $request->integer('per_page', 20)));
+        $operators = Operator::with('user')->orderBy($sort, $direction)->orderBy('id')->paginate($perPage)->withQueryString();
+
+        return view('admin.master.operators', compact('operators', 'sort', 'direction', 'perPage'));
     }
 
     public function operatorStore(StoreOperatorRequest $request): RedirectResponse
@@ -97,10 +110,19 @@ class AdminMasterController extends Controller
         return back()->with('success', 'Operator berhasil dihapus.');
     }
 
-    public function customerProjectIndex(): View
+    public function customerProjectIndex(Request $request): View
     {
+        $sort = $request->string('sort')->toString();
+        $direction = $request->string('direction')->toString() === 'asc' ? 'asc' : 'desc';
+        $sort = in_array($sort, ['customer_name', 'project_name', 'is_active', 'notes'], true) ? $sort : 'customer_name';
+        $perPage = min(100, max(10, (int) $request->integer('per_page', 20)));
+        $customerProjects = CustomerProject::query()->orderBy($sort, $direction)->orderBy('id')->paginate($perPage)->withQueryString();
+
         return view('admin.master.customer-projects', [
-            'customerProjects' => CustomerProject::orderBy('customer_name')->orderBy('project_name')->paginate(20),
+            'customerProjects' => $customerProjects,
+            'sort' => $sort,
+            'direction' => $direction,
+            'perPage' => $perPage,
         ]);
     }
 
