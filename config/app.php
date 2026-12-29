@@ -14,6 +14,7 @@ return [
     */
 
     'name' => env('APP_NAME', 'Laravel'),
+    'allow_public_report_submission' => env('ALLOW_PUBLIC_REPORT_SUBMISSION', false),
 
     /*
     |--------------------------------------------------------------------------

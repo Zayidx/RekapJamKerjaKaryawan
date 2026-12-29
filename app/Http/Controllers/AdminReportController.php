@@ -1,0 +1,103 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Exports\WorkLogsExport;
+use App\Http\Requests\UpdateWorkLogRequest;
+use App\Models\CustomerProject;
+use App\Models\Equipment;
+use App\Models\Operator;
+use App\Models\WorkLog;
+use App\Models\WorkLogAudit;
+use App\Services\WorkLogQuery;
+use Illuminate\Http\RedirectResponse;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\DB;
+use Illuminate\View\View;
+use Maatwebsite\Excel\Facades\Excel;
+use Symfony\Component\HttpFoundation\BinaryFileResponse;
+
+class AdminReportController extends Controller
+{
+    public function dashboard(Request $request, WorkLogQuery $query): View
+    {
+        $filters = $request->only(['date_from', 'date_to', 'operator_id', 'equipment_id', 'customer_project_id', 'sort', 'direction']);
+        $base = $query->apply(WorkLog::query(), $filters);
+        $tabLogs = (clone $base)->with(['operator', 'equipment', 'customerProject', 'creator', 'editor'])->get();
+        $sort = $filters['sort'] ?? 'work_date';
+        $descending = ($filters['direction'] ?? 'desc') !== 'asc';
+        $sortKey = match ($sort) {
+            'equipment' => 'equipment_id',
+            'customer_project' => 'customer_project_id',
+            'work_hours' => 'work_hours',
+            default => 'work_date',
+        };
+        $operatorTabs = $tabLogs->groupBy('operator_id')->map(function ($logs) use ($sortKey, $descending): array {
+            $reports = $logs->sortBy($sortKey, SORT_REGULAR, $descending)->values();
+
+            return [
+                'operator' => $reports->first()->operator,
+                'reports' => $reports,
+                'totalHours' => $reports->sum('work_hours'),
+            ];
+        })->sortBy(fn ($tab) => $tab['operator']->name)->values();
+        $summary = [
+            'hours' => (clone $base)->sum('work_hours'),
+            'reports' => (clone $base)->count(),
+            'equipment' => Equipment::where('is_active', true)->count(),
+            'operators' => Operator::where('is_active', true)->count(),
+        ];
+
+        return view('admin.dashboard', [
+            'operatorTabs' => $operatorTabs,
+            'summary' => $summary,
+            'filters' => $filters,
+            'operators' => Operator::orderBy('name')->get(),
+            'equipment' => Equipment::orderBy('name')->get(),
+            'customerProjects' => CustomerProject::orderBy('customer_name')->orderBy('project_name')->get(),
+        ]);
+    }
+
+    public function edit(WorkLog $workLog): View
+    {
+        return view('admin.reports.edit', [
+            'report' => $workLog->load(['operator', 'equipment', 'audits.user']),
+            'operators' => Operator::orderBy('name')->get(),
+            'equipment' => Equipment::orderBy('name')->get(),
+            'customerProjects' => CustomerProject::orderBy('customer_name')->orderBy('project_name')->get(),
+        ]);
+    }
+
+    public function update(UpdateWorkLogRequest $request, WorkLog $workLog): RedirectResponse
+    {
+        $data = $request->validated();
+        $data['edited_by'] = auth()->id();
+        $old = $workLog->only(['equipment_id', 'operator_id', 'customer_project_id', 'work_date', 'work_hours']);
+
+        DB::transaction(function () use ($workLog, $data, $old): void {
+            $workLog->update($data);
+            foreach ($data as $field => $value) {
+                if ($field === 'edited_by' || (string) ($old[$field] ?? '') === (string) $value) {
+                    continue;
+                }
+                WorkLogAudit::create([
+                    'work_log_id' => $workLog->id,
+                    'user_id' => auth()->id(),
+                    'field' => $field,
+                    'old_value' => $old[$field] ?? null,
+                    'new_value' => $value,
+                    'changed_at' => now(),
+                ]);
+            }
+        });
+
+        return redirect()->route('admin.dashboard')->with('success', 'Laporan dikoreksi dan audit log disimpan.');
+    }
+
+    public function export(Request $request): BinaryFileResponse
+    {
+        $filters = $request->only(['date_from', 'date_to', 'operator_id', 'equipment_id', 'customer_project_id']);
+
+        return Excel::download(new WorkLogsExport($filters), 'rekap-laporan.xlsx');
+    }
+}

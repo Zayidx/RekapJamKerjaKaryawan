@@ -1,0 +1,55 @@
+<?php
+
+namespace Tests\Feature;
+
+use App\Exports\OperatorWorkLogSheet;
+use App\Exports\WorkLogsExport;
+use App\Models\Equipment;
+use App\Models\Operator;
+use App\Models\User;
+use App\Models\WorkLog;
+use Illuminate\Foundation\Testing\RefreshDatabase;
+use Tests\TestCase;
+
+class WorkLogsExportTest extends TestCase
+{
+    use RefreshDatabase;
+
+    public function test_export_creates_one_sheet_per_operator_without_photo_columns(): void
+    {
+        $firstOperator = $this->createOperator('Operator A');
+        $secondOperator = $this->createOperator('Operator B');
+        $equipment = Equipment::factory()->create();
+        WorkLog::factory()->create([
+            'operator_id' => $firstOperator->id,
+            'equipment_id' => $equipment->id,
+            'created_by' => $firstOperator->user_id,
+        ]);
+        WorkLog::factory()->create([
+            'operator_id' => $secondOperator->id,
+            'equipment_id' => $equipment->id,
+            'created_by' => $secondOperator->user_id,
+        ]);
+
+        $sheets = [...(new WorkLogsExport([]))->sheets()];
+
+        $this->assertCount(2, $sheets);
+        $this->assertContainsOnlyInstancesOf(OperatorWorkLogSheet::class, $sheets);
+        $header = $sheets[0]->array()[3];
+        $this->assertSame(['Tanggal', 'Operator', 'Alat', 'Customer / Project', 'Jam Kerja', 'Dibuat Oleh', 'Diperbarui Oleh'], $header);
+        $this->assertNotContains('Foto Laporan', $header);
+        $this->assertNotContains('Catatan Path Foto', $header);
+    }
+
+    private function createOperator(string $name): Operator
+    {
+        $user = User::factory()->create(['name' => $name, 'role' => 'operator']);
+
+        return Operator::create([
+            'user_id' => $user->id,
+            'name' => $name,
+            'nip' => 'NIP-'.$user->id,
+            'is_active' => true,
+        ]);
+    }
+}
