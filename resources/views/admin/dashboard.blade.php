@@ -3,7 +3,10 @@
 <div class="mx-auto max-w-[1440px] p-4 md:p-6">
     <div class="mb-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div><p class="text-xs uppercase tracking-widest text-amber-500">Admin</p><h1 class="text-2xl font-semibold tracking-tight">Dashboard Rekap</h1></div>
-        <a href="{{ route('admin.export', request()->query()) }}" class="rounded-md bg-amber-500 px-4 py-2.5 text-center text-sm font-semibold text-neutral-950 hover:bg-amber-400">Export Excel</a>
+        <div class="flex flex-wrap gap-2 sm:justify-end">
+            <a href="{{ route('admin.export', request()->query()) }}" class="rounded-md bg-amber-500 px-4 py-2.5 text-center text-sm font-semibold text-neutral-950 hover:bg-amber-400">Export Excel</a>
+            <a href="{{ route('admin.backup') }}" class="rounded-md border border-amber-500 px-4 py-2.5 text-center text-sm font-semibold text-amber-400 hover:bg-amber-500 hover:text-neutral-950">Backup SQL</a>
+        </div>
     </div>
 
     <div class="grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-neutral-800 bg-neutral-800 lg:grid-cols-4">

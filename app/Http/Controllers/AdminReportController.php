@@ -9,6 +9,7 @@ use App\Models\Equipment;
 use App\Models\Operator;
 use App\Models\WorkLog;
 use App\Models\WorkLogAudit;
+use App\Services\SqlBackup;
 use App\Services\WorkLogQuery;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -16,6 +17,7 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\View\View;
 use Maatwebsite\Excel\Facades\Excel;
 use Symfony\Component\HttpFoundation\BinaryFileResponse;
+use Symfony\Component\HttpFoundation\StreamedResponse;
 
 class AdminReportController extends Controller
 {
@@ -99,5 +101,17 @@ class AdminReportController extends Controller
         $filters = $request->only(['date_from', 'date_to', 'operator_id', 'equipment_id', 'customer_project_id']);
 
         return Excel::download(new WorkLogsExport($filters), 'rekap-laporan.xlsx');
+    }
+
+    public function backup(SqlBackup $backup): StreamedResponse
+    {
+        $dump = $backup->dump();
+        $filename = 'rekap-jam-kerja-'.now()->format('Ymd-His').'.sql';
+
+        return response()->streamDownload(function () use ($dump): void {
+            echo $dump;
+        }, $filename, [
+            'Content-Type' => 'application/sql; charset=UTF-8',
+        ]);
     }
 }

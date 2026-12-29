@@ -25,6 +25,7 @@ Route::middleware(['auth', 'role:admin'])->prefix('admin')->name('admin.')->grou
     Route::get('/reports/{workLog}/edit', [AdminReportController::class, 'edit'])->name('reports.edit');
     Route::put('/reports/{workLog}', [AdminReportController::class, 'update'])->name('reports.update');
     Route::get('/export', [AdminReportController::class, 'export'])->name('export');
+    Route::get('/backup', [AdminReportController::class, 'backup'])->name('backup');
     Route::get('/equipment', [AdminMasterController::class, 'equipmentIndex'])->name('equipment.index');
     Route::post('/equipment', [AdminMasterController::class, 'equipmentStore'])->name('equipment.store');
     Route::put('/equipment/{equipment}', [AdminMasterController::class, 'equipmentUpdate'])->name('equipment.update');
