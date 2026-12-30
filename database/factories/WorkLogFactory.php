@@ -16,6 +16,7 @@ class WorkLogFactory extends Factory
         return [
             'equipment_id' => Equipment::factory(),
             'operator_id' => Operator::factory(),
+            'customer_project' => fake()->words(2, true),
             'work_date' => fake()->dateTimeBetween('-30 days', 'now')->format('Y-m-d'),
             'work_hours' => fake()->numberBetween(1, 12),
             'created_by' => User::factory(),

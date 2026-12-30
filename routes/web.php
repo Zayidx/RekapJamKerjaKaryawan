@@ -22,8 +22,11 @@ Route::middleware(['auth', 'role:operator'])->prefix('operator')->name('operator
 
 Route::middleware(['auth', 'role:admin'])->prefix('admin')->name('admin.')->group(function () {
     Route::get('/dashboard', [AdminReportController::class, 'dashboard'])->name('dashboard');
+    Route::get('/reports/create', [AdminReportController::class, 'create'])->name('reports.create');
+    Route::post('/reports', [AdminReportController::class, 'store'])->name('reports.store');
     Route::get('/reports/{workLog}/edit', [AdminReportController::class, 'edit'])->name('reports.edit');
     Route::put('/reports/{workLog}', [AdminReportController::class, 'update'])->name('reports.update');
+    Route::delete('/reports/{workLog}', [AdminReportController::class, 'destroy'])->name('reports.destroy');
     Route::get('/export', [AdminReportController::class, 'export'])->name('export');
     Route::get('/export-excel', [AdminReportController::class, 'exportPage'])->name('export-page');
     Route::get('/backup', [AdminReportController::class, 'backup'])->name('backup');

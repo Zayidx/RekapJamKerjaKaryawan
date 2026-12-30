@@ -5,16 +5,18 @@
 <div class="overflow-x-auto rounded-lg border border-neutral-800">
 <table class="min-w-full text-sm">
 <thead class="bg-neutral-900 text-xs uppercase tracking-wide text-neutral-400"><tr>
-    <tr><th>Tanggal</th><th>Alat</th><th>Jam</th><th>Aksi</th></tr>
+    <th class="px-3 py-3 text-left">Tanggal</th><th class="px-3 py-3 text-left">Alat</th><th class="px-3 py-3 text-left">Customer Project</th><th class="px-3 py-3 text-right">Jam</th><th class="px-3 py-3 text-right">Aksi</th>
+</tr></thead><tbody class="divide-y divide-neutral-800">
     @foreach($reports as $report)
         <tr class="border-t border-neutral-800 hover:bg-neutral-900">
             <td class="px-3 py-3 tabular-nums">{{ $report->work_date->format('d-m-Y') }}</td>
             <td class="px-3 py-3">{{ $report->equipment->name }}</td>
+            <td class="px-3 py-3">{{ $report->customer_project }}</td>
             <td class="px-3 py-3 text-right tabular-nums">{{ \App\Support\HoursFormatter::format($report->work_hours) }}</td>
             <td class="px-3 py-3 text-right"><a href="{{ route('operator.reports.edit', $report) }}" class="text-amber-400 hover:text-amber-300">Edit</a></td>
         </tr>
     @endforeach
-</table>
+</tbody></table>
 </div>
 <div class="mt-4 border-t border-neutral-800 pt-4 text-sm text-neutral-400">
     <p class="tabular-nums">Menampilkan {{ $reports->firstItem() ?? 0 }}–{{ $reports->lastItem() ?? 0 }} dari {{ $reports->total() }} data</p>

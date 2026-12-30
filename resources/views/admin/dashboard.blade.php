@@ -1,42 +1,118 @@
 @extends('layouts.app')
 @section('content')
-<div class="mx-auto max-w-[1440px] p-4 md:p-6">
-    <div class="mb-6"><p class="text-xs uppercase tracking-widest text-amber-500">Admin</p><h1 class="text-2xl font-semibold tracking-tight">Dashboard Rekap</h1></div>
-    <div class="grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-neutral-800 bg-neutral-800 lg:grid-cols-4">
-        <div class="bg-neutral-900 p-4"><p class="text-xs uppercase text-neutral-500">Total Jam</p><p class="mt-2 text-2xl font-semibold text-amber-400 tabular-nums">{{ \App\Support\HoursFormatter::format($summary['hours']) }}</p></div>
-        <div class="bg-neutral-900 p-4"><p class="text-xs uppercase text-neutral-500">Jumlah Laporan</p><p class="mt-2 text-2xl font-semibold tabular-nums">{{ $summary['reports'] }}</p></div>
-        <div class="bg-neutral-900 p-4"><p class="text-xs uppercase text-neutral-500">Alat Aktif</p><p class="mt-2 text-2xl font-semibold tabular-nums">{{ $summary['equipment'] }}</p></div>
-        <div class="bg-neutral-900 p-4"><p class="text-xs uppercase text-neutral-500">Operator Aktif</p><p class="mt-2 text-2xl font-semibold tabular-nums">{{ $summary['operators'] }}</p></div>
-    </div>
+<div class="mx-auto max-w-[1440px] space-y-5 p-4 md:p-6">
+    <header class="flex flex-wrap items-center justify-between gap-3">
+        <h1 class="text-2xl font-semibold tracking-tight">Rekap jam kerja</h1>
+        <div class="flex gap-2">
+            <a href="{{ route('admin.reports.create') }}" class="rounded-lg bg-amber-500 px-4 py-2 text-sm font-semibold text-neutral-950 hover:bg-amber-400">Buat Rekap</a>
+            <a href="{{ route('admin.export-page') }}" class="rounded-lg border border-neutral-700 px-4 py-2 text-sm font-medium hover:bg-neutral-800">Ekspor Excel</a>
+        </div>
+    </header>
+    <dl class="grid grid-cols-2 gap-3 tabular-nums lg:grid-cols-4">
+        <div class="rounded-xl border border-amber-500/30 bg-amber-500/10 p-4">
+            <dt class="text-sm text-neutral-300">Total jam kerja</dt>
+            <dd class="my-1 text-2xl font-semibold text-amber-400">{{ \App\Support\HoursFormatter::format($summary['hours']) }} jam</dd>
+            <dd class="text-xs text-neutral-400">Sesuai filter</dd>
+        </div>
+        <div class="rounded-xl border border-neutral-800 bg-neutral-900 p-4">
+            <dt class="text-sm text-neutral-300">Jumlah laporan</dt>
+            <dd class="my-1 text-2xl font-semibold">{{ $summary['reports'] }}</dd>
+            <dd class="text-xs text-neutral-400">Sesuai filter</dd>
+        </div>
+        <div class="rounded-xl border border-neutral-800 bg-neutral-900 p-4">
+            <dt class="text-sm text-neutral-300">Alat aktif</dt>
+            <dd class="my-1 text-2xl font-semibold">{{ $summary['equipment'] }}</dd>
+            <dd class="text-xs text-neutral-400">Seluruh data</dd>
+        </div>
+        <div class="rounded-xl border border-neutral-800 bg-neutral-900 p-4">
+            <dt class="text-sm text-neutral-300">Operator aktif</dt>
+            <dd class="my-1 text-2xl font-semibold">{{ $summary['operators'] }}</dd>
+            <dd class="text-xs text-neutral-400">Seluruh data</dd>
+        </div>
+    </dl>
 
-    <form method="GET" class="mt-6 rounded-lg border border-neutral-800 bg-neutral-900 p-4">
-        <div class="grid gap-3 md:grid-cols-2 lg:grid-cols-4">
-            <label class="text-sm text-neutral-300">Dari<input type="date" name="date_from" value="{{ $filters['date_from'] ?? '' }}" class="mt-2 w-full rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5 tabular-nums"></label>
-            <label class="text-sm text-neutral-300">Sampai<input type="date" name="date_to" value="{{ $filters['date_to'] ?? '' }}" class="mt-2 w-full rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5 tabular-nums"></label>
-            <label class="text-sm text-neutral-300">Operator<select name="operator_id" class="mt-2 w-full rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5"><option value="">Semua</option>@foreach($operators as $operator)<option value="{{ $operator->id }}" @selected(($filters['operator_id'] ?? '') == $operator->id)>{{ $operator->name }}</option>@endforeach</select></label>
-            <label class="text-sm text-neutral-300">Alat<select name="equipment_id" class="mt-2 w-full rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5"><option value="">Semua</option>@foreach($equipment as $item)<option value="{{ $item->id }}" @selected(($filters['equipment_id'] ?? '') == $item->id)>{{ $item->name }}</option>@endforeach</select></label>
+    <form method="GET" class="grid grid-cols-2 items-end gap-3 rounded-xl border border-neutral-800 bg-neutral-900 p-4 [color-scheme:dark] md:grid-cols-4 2xl:grid-cols-8">
+        <input type="hidden" name="equipment_tab" id="equipment-tab-filter" value="{{ request('equipment_tab') }}">
+        <label class="min-w-0 text-sm text-neutral-300">Dari<input type="date" name="date_from" value="{{ $filters['date_from'] ?? '' }}" class="mt-1 block h-11 w-full min-w-0 rounded-md border border-neutral-700 bg-neutral-950 px-2 tabular-nums"></label>
+        <label class="min-w-0 text-sm text-neutral-300">Sampai<input type="date" name="date_to" value="{{ $filters['date_to'] ?? '' }}" class="mt-1 block h-11 w-full min-w-0 rounded-md border border-neutral-700 bg-neutral-950 px-2 tabular-nums"></label>
+        <label class="col-span-2 md:col-span-1 min-w-0 text-sm text-neutral-300">Operator<select name="operator_id" class="mt-1 block h-11 w-full min-w-0 rounded-md border border-neutral-700 bg-neutral-950 px-2"><option value="">Semua</option>@foreach($operators as $operator)<option value="{{ $operator->id }}" @selected(($filters['operator_id'] ?? '') == $operator->id)>{{ $operator->name }}</option>@endforeach</select></label>
+        <label class="col-span-2 md:col-span-1 min-w-0 text-sm text-neutral-300">Alat<select name="equipment_id" class="mt-1 block h-11 w-full min-w-0 rounded-md border border-neutral-700 bg-neutral-950 px-2"><option value="">Semua</option>@foreach($equipment as $item)<option value="{{ $item->id }}" @selected(($filters['equipment_id'] ?? '') == $item->id)>{{ $item->name }}</option>@endforeach</select></label>
+        <label class="min-w-0 text-sm text-neutral-300">Urutkan menurut<select name="sort" class="mt-1 block h-11 w-full min-w-0 rounded-md border border-neutral-700 bg-neutral-950 px-2"><option value="work_date" @selected(($filters['sort'] ?? '') == 'work_date')>Tanggal</option><option value="operator" @selected(($filters['sort'] ?? '') == 'operator')>Operator</option><option value="work_hours" @selected(($filters['sort'] ?? '') == 'work_hours')>Jam Kerja</option></select></label>
+        <label class="min-w-0 text-sm text-neutral-300">Urutan<select name="direction" class="mt-1 block h-11 w-full min-w-0 rounded-md border border-neutral-700 bg-neutral-950 px-2"><option value="desc" @selected(($filters['direction'] ?? '') != 'asc')>Turun</option><option value="asc" @selected(($filters['direction'] ?? '') == 'asc')>Naik</option></select></label>
+        <div class="col-span-2 flex gap-2 text-sm font-medium">
+            <button class="h-11 flex-1 rounded-md bg-amber-400 text-neutral-950 hover:bg-amber-300">Terapkan filter</button>
+            <a href="{{ route('admin.dashboard') }}" class="rounded-md border border-neutral-700 px-4 py-3 hover:bg-neutral-800">Reset</a>
         </div>
-        <div class="mt-3 grid gap-3 sm:grid-cols-3">
-            <label class="text-sm text-neutral-300">Sort<select name="sort" class="mt-2 w-full rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5"><option value="work_date" @selected(($filters['sort'] ?? '') == 'work_date')>Tanggal</option><option value="operator" @selected(($filters['sort'] ?? '') == 'operator')>Operator</option><option value="work_hours" @selected(($filters['sort'] ?? '') == 'work_hours')>Jam Kerja</option></select></label>
-            <label class="text-sm text-neutral-300">Urutan<select name="direction" class="mt-2 w-full rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5"><option value="desc" @selected(($filters['direction'] ?? '') != 'asc')>Turun</option><option value="asc" @selected(($filters['direction'] ?? '') == 'asc')>Naik</option></select></label>
-            <div class="flex items-end gap-2"><button class="rounded-md bg-amber-500 px-4 py-2.5 text-sm font-semibold text-neutral-950">Filter</button><a href="{{ route('admin.dashboard') }}" class="rounded-md border border-neutral-700 px-4 py-2.5 text-sm text-neutral-300">Reset</a></div>
-        </div>
-        <p class="mt-3 text-xs text-neutral-500">Kosongkan tanggal dari/sampai untuk semua periode.</p>
     </form>
 
-    <div class="mt-6 flex flex-wrap gap-2">@foreach($equipmentTabs as $index => $tab)<button type="button" data-tab-button="{{ $tab['equipment']->id }}" class="rounded-md border border-neutral-700 px-3 py-2 text-sm text-neutral-300 hover:border-amber-500 hover:text-amber-400">{{ $tab['equipment']->name }} · {{ \App\Support\HoursFormatter::format($tab['totalHours']) }} jam</button>@endforeach</div>
-    @foreach($equipmentTabs as $index => $tab)
-        <section id="equipment-tab-{{ $tab['equipment']->id }}" data-tab-section class="mt-4" @if($index > 0) style="display:none" @endif>
-            <div class="mb-3"><h2 class="text-lg font-semibold">{{ $tab['equipment']->name }}</h2><p class="text-sm text-neutral-400">Total penggunaan {{ \App\Support\HoursFormatter::format($tab['totalHours']) }} jam pada periode/filter aktif</p></div>
-            <div class="overflow-x-auto rounded-lg border border-neutral-800"><table class="min-w-full text-sm"><thead class="bg-neutral-900 text-xs uppercase tracking-wide text-neutral-400"><tr><th class="px-3 py-3 text-left">Tanggal</th><th class="px-3 py-3 text-left">Operator</th><th class="px-3 py-3 text-right">Jam</th><th class="px-3 py-3 text-right">Aksi</th></tr></thead><tbody class="divide-y divide-neutral-800">@foreach($tab['reports'] as $report)<tr class="hover:bg-neutral-900"><td class="px-3 py-3 tabular-nums">{{ $report->work_date->format('d-m-Y') }}</td><td class="px-3 py-3">{{ $report->operator->name }}</td><td class="px-3 py-3 text-right tabular-nums">{{ \App\Support\HoursFormatter::format($report->work_hours) }}</td><td class="px-3 py-3 text-right"><a href="{{ route('admin.reports.edit', $report) }}" class="text-amber-400">Edit / Audit</a></td></tr>@endforeach</tbody></table></div>
+    @if($equipmentTabs->isEmpty())
+        <div class="rounded-xl border border-neutral-800 p-8 text-center">
+            <p>Tidak ada laporan untuk filter ini.</p>
+            <a href="{{ route('admin.dashboard') }}" class="mt-2 inline-block text-sm text-amber-400 hover:underline">Tampilkan semua laporan</a>
+        </div>
+    @else
+        <section class="overflow-hidden rounded-xl border border-neutral-800 bg-neutral-900">
+            <div class="flex flex-wrap items-center justify-between gap-3 p-4">
+                <h2 class="text-lg font-semibold">Laporan per alat</h2>
+                <select aria-label="Pilih laporan alat" id="report-equipment" class="w-full rounded-lg border border-neutral-700 bg-neutral-950 p-2.5 text-sm sm:w-80">
+                    @foreach($equipmentTabs as $tab)
+                        <option value="equipment-{{ $tab['equipment']->id }}" @selected(request('equipment_tab') == $tab['equipment']->id)>{{ $tab['equipment']->name }} · {{ \App\Support\HoursFormatter::format($tab['totalHours']) }} jam</option>
+                    @endforeach
+                </select>
+            </div>
+            @foreach($equipmentTabs as $tab)
+                <div id="equipment-{{ $tab['equipment']->id }}" data-reports class="overflow-x-auto" @if(!$loop->first) hidden @endif>
+                    <table class="w-full text-left text-sm tabular-nums">
+                        <caption class="sr-only">{{ $tab['equipment']->name }}</caption>
+                        <thead class="bg-neutral-800 text-neutral-300">
+                            <tr>
+                                <th class="p-3 font-medium">Tanggal</th>
+                                <th class="p-3 font-medium">Operator</th>
+                                <th class="p-3 font-medium">Customer Project</th>
+                                <th class="p-3 text-right font-medium">Jam</th>
+                                <th class="p-3 text-right font-medium">Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-neutral-800">
+                            @if($tab['reports']->isEmpty())
+                                <tr><td colspan="5" class="p-6 text-center text-neutral-400">Tidak ada rekap untuk alat ini pada filter aktif.</td></tr>
+                            @endif
+                            @foreach($tab['reports'] as $report)
+                                <tr class="hover:bg-neutral-800/70">
+                                    <td class="whitespace-nowrap p-3 text-neutral-300">{{ $report->work_date->locale('id')->translatedFormat('d M Y') }}</td>
+                                    <td class="p-3">{{ $report->operator->name }}</td>
+                                    <td class="p-3">{{ $report->customer_project }}</td>
+                                    <td class="p-3 text-right font-semibold">{{ \App\Support\HoursFormatter::format($report->work_hours) }}</td>
+                                    <td class="whitespace-nowrap p-3 text-right">
+                                        <div class="flex items-center justify-end gap-3">
+                                            <a href="{{ route('admin.reports.edit', ['workLog' => $report] + request()->query()) }}" class="py-3 text-amber-400 hover:underline">Edit / Audit</a>
+                                            <form method="POST" action="{{ route('admin.reports.destroy', ['workLog' => $report] + request()->except('equipment_tab')) }}" onsubmit="return confirm('Hapus rekap ini? Riwayat auditnya juga akan terhapus.')">
+                                                @csrf @method('DELETE')
+                                                <input type="hidden" name="equipment_tab" value="{{ $tab['equipment']->id }}">
+                                                <button type="submit" class="text-red-400 hover:underline">Hapus</button>
+                                            </form>
+                                        </div>
+                                    </td>
+                                </tr>
+                            @endforeach
+                        </tbody>
+                    </table>
+                </div>
+            @endforeach
         </section>
-    @endforeach
-    @if($equipmentTabs->isEmpty())<div class="mt-6 rounded-md border border-neutral-800 bg-neutral-900 p-8 text-center text-neutral-400">Tidak ada laporan untuk filter ini.</div>@endif
+        <script>
+            const equipmentPicker = document.getElementById('report-equipment');
+            function showEquipmentReports() {
+                document.querySelectorAll('[data-reports]').forEach(panel => {
+                    panel.hidden = panel.id !== equipmentPicker.value;
+                });
+            }
+            equipmentPicker.addEventListener('change', showEquipmentReports);
+            equipmentPicker.addEventListener('change', () => {
+                document.getElementById('equipment-tab-filter').value = equipmentPicker.value.replace('equipment-', '');
+            });
+            window.addEventListener('pageshow', showEquipmentReports);
+        </script>
+    @endif
 </div>
-<script>
-document.querySelectorAll('[data-tab-button]').forEach(button => button.addEventListener('click', () => {
-    document.querySelectorAll('[data-tab-section]').forEach(section => section.style.display = 'none');
-    document.getElementById('equipment-tab-' + button.dataset.tabButton).style.display = 'block';
-}));
-</script>
 @endsection

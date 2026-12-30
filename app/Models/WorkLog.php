@@ -12,7 +12,7 @@ class WorkLog extends Model
     use HasFactory;
 
     protected $fillable = [
-        'equipment_id', 'operator_id', 'work_date',
+        'equipment_id', 'operator_id', 'customer_project', 'work_date',
         'work_hours', 'created_by', 'edited_by',
     ];
 

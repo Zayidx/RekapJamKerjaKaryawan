@@ -1,16 +1,21 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 @section('content')
 <div class="mx-auto max-w-5xl p-4 md:p-6">
     <div class="mb-6"><p class="text-xs uppercase tracking-widest text-amber-500">Admin</p><h1 class="text-2xl font-semibold tracking-tight">Edit / Koreksi Laporan</h1></div>
-    <form method="POST" action="{{ route('admin.reports.update', $report) }}" class="rounded-lg border border-neutral-800 bg-neutral-900 p-4 md:p-6">
+    <form method="POST" action="{{ route('admin.reports.update', ['workLog' => $report] + request()->query()) }}" class="rounded-lg border border-neutral-800 bg-neutral-900 p-4 md:p-6">
         @csrf @method('PUT')
         <div class="grid gap-4 md:grid-cols-2">
             <label class="text-sm font-medium text-neutral-300">Operator<select name="operator_id" class="mt-2 w-full rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5">@foreach($operators as $operator)<option value="{{ $operator->id }}" @selected($report->operator_id == $operator->id)>{{ $operator->name }}</option>@endforeach</select></label>
             <label class="text-sm font-medium text-neutral-300">Alat<select name="equipment_id" class="mt-2 w-full rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5">@foreach($equipment as $item)<option value="{{ $item->id }}" @selected($report->equipment_id == $item->id)>{{ $item->name }}</option>@endforeach</select></label>
+            <label class="text-sm font-medium text-neutral-300 sm:col-span-2">Customer Project<input type="text" name="customer_project" value="{{ old('customer_project', $report->customer_project) }}" maxlength="255" required class="mt-2 w-full rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5 uppercase"></label>
             <label class="text-sm font-medium text-neutral-300">Tanggal<input type="date" name="work_date" value="{{ old('work_date', $report->work_date->format('Y-m-d')) }}" required class="mt-2 w-full rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5 tabular-nums"></label>
             <label class="text-sm font-medium text-neutral-300">Jam Kerja<input type="number" step="1" min="1" max="24" name="work_hours" value="{{ old('work_hours', \App\Support\HoursFormatter::format($report->work_hours)) }}" required class="mt-2 w-full rounded-md border border-neutral-700 bg-neutral-950 px-3 py-2.5 tabular-nums"></label>
         </div>
         <button class="mt-6 rounded-md bg-amber-500 px-4 py-3 text-sm font-semibold text-neutral-950 hover:bg-amber-400">Simpan & Audit</button>
+    </form>
+    <form method="POST" action="{{ route('admin.reports.destroy', ['workLog' => $report] + request()->query()) }}" onsubmit="return confirm('Hapus rekap ini? Riwayat auditnya juga akan terhapus.')" class="mt-3 text-right">
+        @csrf @method('DELETE')
+        <button type="submit" class="rounded-md border border-red-800 px-4 py-2 text-sm text-red-400 hover:bg-red-950">Hapus Rekap</button>
     </form>
     <div class="mt-6 rounded-lg border border-neutral-800">
         <h2 class="border-b border-neutral-800 px-4 py-3 text-lg font-semibold">Audit Log</h2>

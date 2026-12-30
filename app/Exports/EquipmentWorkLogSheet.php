@@ -36,7 +36,7 @@ class EquipmentWorkLogSheet implements Export, FromArray, WithColumnWidths, With
             ['REKAP PENGGUNAAN ALAT - '.$this->equipment->code.' - '.$this->equipment->name],
             ['Periode: '.$period],
             [],
-            ['Tanggal', 'Operator', 'Alat', 'Jam Kerja', 'Dibuat Oleh', 'Diperbarui Oleh'],
+            ['Tanggal', 'Operator', 'Alat', 'Customer Project', 'Jam Kerja', 'Dibuat Oleh', 'Diperbarui Oleh'],
         ];
         $totalHours = 0;
 
@@ -46,6 +46,7 @@ class EquipmentWorkLogSheet implements Export, FromArray, WithColumnWidths, With
                 $log->work_date,
                 $log->operator->name,
                 $log->equipment->name,
+                $log->customer_project,
                 (int) $log->work_hours,
                 $log->creator?->name,
                 $log->editor?->name,
@@ -53,7 +54,7 @@ class EquipmentWorkLogSheet implements Export, FromArray, WithColumnWidths, With
         }
 
         $this->totalRow = count($rows) + 1;
-        $rows[] = ['', 'TOTAL JAM PENGGUNAAN '.$this->equipment->name, '', $totalHours, '', ''];
+        $rows[] = ['', 'TOTAL JAM PENGGUNAAN '.$this->equipment->name, '', '', $totalHours, '', ''];
 
         return $rows;
     }
@@ -65,7 +66,7 @@ class EquipmentWorkLogSheet implements Export, FromArray, WithColumnWidths, With
 
     public function columnWidths(): array
     {
-        return ['A' => 14, 'B' => 24, 'C' => 32, 'D' => 13, 'E' => 22, 'F' => 22];
+        return ['A' => 14, 'B' => 24, 'C' => 32, 'D' => 30, 'E' => 13, 'F' => 22, 'G' => 22];
     }
 
     public function styles(Worksheet $sheet): array
@@ -100,17 +101,17 @@ class EquipmentWorkLogSheet implements Export, FromArray, WithColumnWidths, With
         return [
             AfterSheet::class => function (AfterSheet $event): void {
                 $sheet = $event->sheet->getDelegate();
-                $sheet->mergeCells('A1:F1');
-                $sheet->mergeCells('A2:F2');
-                $sheet->getStyle('A1:F1')->getAlignment()->setHorizontal(Alignment::HORIZONTAL_CENTER);
-                $sheet->getStyle('A2:F2')->getAlignment()->setHorizontal(Alignment::HORIZONTAL_CENTER);
-                $sheet->getStyle('A5:F'.$this->totalRow)->getAlignment()->setVertical(Alignment::VERTICAL_TOP);
-                $sheet->getStyle('A5:F'.($this->totalRow - 1))->getBorders()->getAllBorders()->setBorderStyle(Border::BORDER_THIN);
-                $sheet->getStyle('A5:F'.($this->totalRow - 1))->getBorders()->getAllBorders()->getColor()->setRGB('D1D5DB');
-                $sheet->getStyle('D5:D'.$this->totalRow)->getNumberFormat()->setFormatCode('0');
+                $sheet->mergeCells('A1:G1');
+                $sheet->mergeCells('A2:G2');
+                $sheet->getStyle('A1:G1')->getAlignment()->setHorizontal(Alignment::HORIZONTAL_CENTER);
+                $sheet->getStyle('A2:G2')->getAlignment()->setHorizontal(Alignment::HORIZONTAL_CENTER);
+                $sheet->getStyle('A5:G'.$this->totalRow)->getAlignment()->setVertical(Alignment::VERTICAL_TOP);
+                $sheet->getStyle('A5:G'.($this->totalRow - 1))->getBorders()->getAllBorders()->setBorderStyle(Border::BORDER_THIN);
+                $sheet->getStyle('A5:G'.($this->totalRow - 1))->getBorders()->getAllBorders()->getColor()->setRGB('D1D5DB');
+                $sheet->getStyle('E5:E'.$this->totalRow)->getNumberFormat()->setFormatCode('0');
                 $sheet->getStyle('A5:A'.$this->totalRow)->getNumberFormat()->setFormatCode('dd-mm-yyyy');
-                $sheet->getStyle('A1:F1')->getBorders()->getBottom()->setBorderStyle(Border::BORDER_MEDIUM);
-                $sheet->getStyle('A1:F1')->getBorders()->getBottom()->getColor()->setRGB('F59E0B');
+                $sheet->getStyle('A1:G1')->getBorders()->getBottom()->setBorderStyle(Border::BORDER_MEDIUM);
+                $sheet->getStyle('A1:G1')->getBorders()->getBottom()->getColor()->setRGB('F59E0B');
                 $sheet->freezePane('A5');
             },
         ];

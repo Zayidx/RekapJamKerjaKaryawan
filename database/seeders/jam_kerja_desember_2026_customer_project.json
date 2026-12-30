@@ -1,0 +1,3145 @@
+[
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-01",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-02",
+    "work_hours": 12,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-03",
+    "work_hours": 12,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-04",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-05",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-07",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-08",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-09",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-10",
+    "work_hours": 12,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-11",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-12",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-13",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-14",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-15",
+    "work_hours": 6,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-16",
+    "work_hours": 6,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-17",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-18",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-19",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-20",
+    "work_hours": 6,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-21",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-22",
+    "work_hours": 12,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-23",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-24",
+    "work_hours": 4,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-26",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A01",
+    "operator_name": "SUPARMAN",
+    "work_date": "2026-12-27",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-01",
+    "work_hours": 13,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-02",
+    "work_hours": 8,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-03",
+    "work_hours": 13,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-04",
+    "work_hours": 9,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-05",
+    "work_hours": 9,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-06",
+    "work_hours": 11,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-07",
+    "work_hours": 5,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-08",
+    "work_hours": 8,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-09",
+    "work_hours": 18,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-10",
+    "work_hours": 4,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-11",
+    "work_hours": 15,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-12",
+    "work_hours": 9,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-13",
+    "work_hours": 8,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-14",
+    "work_hours": 8,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-15",
+    "work_hours": 8,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-16",
+    "work_hours": 8,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-17",
+    "work_hours": 12,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-18",
+    "work_hours": 12,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-19",
+    "work_hours": 12,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-20",
+    "work_hours": 10,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-21",
+    "work_hours": 14,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-22",
+    "work_hours": 12,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-23",
+    "work_hours": 15,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A03",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-24",
+    "work_hours": 4,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-01",
+    "work_hours": 6,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-02",
+    "work_hours": 4,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-03",
+    "work_hours": 7,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-04",
+    "work_hours": 7,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-05",
+    "work_hours": 6,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-06",
+    "work_hours": 4,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-07",
+    "work_hours": 7,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-08",
+    "work_hours": 6,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-09",
+    "work_hours": 7,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-10",
+    "work_hours": 7,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-11",
+    "work_hours": 6,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-12",
+    "work_hours": 8,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-13",
+    "work_hours": 5,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-14",
+    "work_hours": 10,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-15",
+    "work_hours": 11,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-16",
+    "work_hours": 9,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-17",
+    "work_hours": 9,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-18",
+    "work_hours": 11,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-19",
+    "work_hours": 4,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-21",
+    "work_hours": 8,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-22",
+    "work_hours": 8,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-23",
+    "work_hours": 8,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-24",
+    "work_hours": 15,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A05",
+    "operator_name": "DIMAS",
+    "work_date": "2026-12-26",
+    "work_hours": 8,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-01",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-02",
+    "work_hours": 12,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-03",
+    "work_hours": 12,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-04",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-05",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-06",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-07",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-08",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-09",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-10",
+    "work_hours": 12,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-11",
+    "work_hours": 5,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-12",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-13",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-14",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-15",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-16",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-17",
+    "work_hours": 12,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-18",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-19",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-20",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-21",
+    "work_hours": 12,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-22",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-23",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-24",
+    "work_hours": 4,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-26",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A07",
+    "operator_name": "MARZUKI",
+    "work_date": "2026-12-27",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-02",
+    "work_hours": 6,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-03",
+    "work_hours": 7,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-04",
+    "work_hours": 6,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-05",
+    "work_hours": 7,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-07",
+    "work_hours": 7,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-08",
+    "work_hours": 7,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-09",
+    "work_hours": 10,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-10",
+    "work_hours": 6,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-11",
+    "work_hours": 6,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-12",
+    "work_hours": 8,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-13",
+    "work_hours": 7,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-14",
+    "work_hours": 8,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-15",
+    "work_hours": 8,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-16",
+    "work_hours": 5,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-17",
+    "work_hours": 9,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-18",
+    "work_hours": 7,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-20",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-21",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-22",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-23",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-24",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-26",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A09",
+    "operator_name": "ZAENAL",
+    "work_date": "2026-12-27",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-01",
+    "work_hours": 14,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-02",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-03",
+    "work_hours": 10,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-04",
+    "work_hours": 10,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-05",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-06",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-07",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-08",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-09",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-10",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-11",
+    "work_hours": 7,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-12",
+    "work_hours": 13,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-13",
+    "work_hours": 14,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-14",
+    "work_hours": 20,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-15",
+    "work_hours": 14,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-16",
+    "work_hours": 15,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-17",
+    "work_hours": 10,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-18",
+    "work_hours": 18,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-19",
+    "work_hours": 7,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-20",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-21",
+    "work_hours": 16,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-22",
+    "work_hours": 8,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-23",
+    "work_hours": 7,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "SISWOYO",
+    "work_date": "2026-12-24",
+    "work_hours": 10,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A11",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-26",
+    "work_hours": 4,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "KODIRIN",
+    "work_date": "2026-12-01",
+    "work_hours": 5,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "KODIRIN",
+    "work_date": "2026-12-02",
+    "work_hours": 6,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "KODIRIN",
+    "work_date": "2026-12-03",
+    "work_hours": 4,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "KODIRIN",
+    "work_date": "2026-12-04",
+    "work_hours": 4,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "KODIRIN",
+    "work_date": "2026-12-05",
+    "work_hours": 8,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "KODIRIN",
+    "work_date": "2026-12-06",
+    "work_hours": 8,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "KODIRIN",
+    "work_date": "2026-12-07",
+    "work_hours": 6,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-07",
+    "work_hours": 3,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-08",
+    "work_hours": 4,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-11",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-12",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-13",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-14",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-15",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-16",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-17",
+    "work_hours": 12,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-18",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-19",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-20",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-21",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-22",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-23",
+    "work_hours": 6,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-24",
+    "work_hours": 5,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-26",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-27",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-01",
+    "work_hours": 4,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-02",
+    "work_hours": 11,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-03",
+    "work_hours": 8,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-04",
+    "work_hours": 6,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-05",
+    "work_hours": 12,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-06",
+    "work_hours": 7,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-07",
+    "work_hours": 7,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-08",
+    "work_hours": 6,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-10",
+    "work_hours": 6,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-12",
+    "work_hours": 5,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-13",
+    "work_hours": 11,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-14",
+    "work_hours": 7,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-15",
+    "work_hours": 7,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-16",
+    "work_hours": 4,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-18",
+    "work_hours": 10,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-19",
+    "work_hours": 6,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-20",
+    "work_hours": 7,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-21",
+    "work_hours": 9,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-22",
+    "work_hours": 7,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-24",
+    "work_hours": 6,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-25",
+    "work_hours": 5,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-26",
+    "work_hours": 5,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A17",
+    "operator_name": "ARIP M",
+    "work_date": "2026-12-27",
+    "work_hours": 4,
+    "customer_project": "PAK AMAN-CIBITUNG"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-01",
+    "work_hours": 6,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-02",
+    "work_hours": 5,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-03",
+    "work_hours": 8,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-04",
+    "work_hours": 7,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-05",
+    "work_hours": 7,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-06",
+    "work_hours": 7,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-07",
+    "work_hours": 7,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-08",
+    "work_hours": 6,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-09",
+    "work_hours": 7,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-10",
+    "work_hours": 7,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-11",
+    "work_hours": 4,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-12",
+    "work_hours": 8,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-13",
+    "work_hours": 1,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-14",
+    "work_hours": 7,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-15",
+    "work_hours": 11,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-16",
+    "work_hours": 9,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-17",
+    "work_hours": 9,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-18",
+    "work_hours": 7,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-21",
+    "work_hours": 8,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-22",
+    "work_hours": 8,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-23",
+    "work_hours": 8,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-24",
+    "work_hours": 15,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A19",
+    "operator_name": "JASMAN",
+    "work_date": "2026-12-26",
+    "work_hours": 8,
+    "customer_project": "PAK UTE-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A21",
+    "operator_name": "RIKI",
+    "work_date": "2026-12-01",
+    "work_hours": 8,
+    "customer_project": "PAK ABAY-TELUKJAMBE BARAT"
+  },
+  {
+    "equipment_code": "A21",
+    "operator_name": "RIKI",
+    "work_date": "2026-12-02",
+    "work_hours": 4,
+    "customer_project": "PAK ABAY-TELUKJAMBE BARAT"
+  },
+  {
+    "equipment_code": "A21",
+    "operator_name": "RIKI",
+    "work_date": "2026-12-02",
+    "work_hours": 2,
+    "customer_project": "PAK ABAY-TELUKJAMBE BARAT"
+  },
+  {
+    "equipment_code": "A21",
+    "operator_name": "RIKI",
+    "work_date": "2026-12-03",
+    "work_hours": 4,
+    "customer_project": "PAK ABAY-TELUKJAMBE BARAT"
+  },
+  {
+    "equipment_code": "A21",
+    "operator_name": "RIKI",
+    "work_date": "2026-12-03",
+    "work_hours": 7,
+    "customer_project": "PAK ABAY-TELUKJAMBE BARAT"
+  },
+  {
+    "equipment_code": "A21",
+    "operator_name": "RIKI",
+    "work_date": "2026-12-04",
+    "work_hours": 5,
+    "customer_project": "PAK ABAY-TELUKJAMBE BARAT"
+  },
+  {
+    "equipment_code": "A21",
+    "operator_name": "RIKI",
+    "work_date": "2026-12-04",
+    "work_hours": 5,
+    "customer_project": "PAK ABAY-TELUKJAMBE BARAT"
+  },
+  {
+    "equipment_code": "A21",
+    "operator_name": "RIKI",
+    "work_date": "2026-12-05",
+    "work_hours": 7,
+    "customer_project": "PAK ABAY-TELUKJAMBE BARAT"
+  },
+  {
+    "equipment_code": "A21",
+    "operator_name": "RIKI",
+    "work_date": "2026-12-09",
+    "work_hours": 4,
+    "customer_project": "PAK ABAY-TELUKJAMBE BARAT"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-01",
+    "work_hours": 14,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-02",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-03",
+    "work_hours": 14,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-04",
+    "work_hours": 11,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-05",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-06",
+    "work_hours": 14,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-07",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-08",
+    "work_hours": 14,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-09",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-10",
+    "work_hours": 13,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-11",
+    "work_hours": 13,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-12",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-13",
+    "work_hours": 8,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-14",
+    "work_hours": 14,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-15",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-16",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-17",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-18",
+    "work_hours": 10,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-19",
+    "work_hours": 9,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-20",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-21",
+    "work_hours": 14,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-22",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-23",
+    "work_hours": 5,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "IYUS",
+    "work_date": "2026-12-24",
+    "work_hours": 10,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "RIKI",
+    "work_date": "2026-12-25",
+    "work_hours": 11,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "RIKI",
+    "work_date": "2026-12-26",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A23",
+    "operator_name": "RIKI",
+    "work_date": "2026-12-27",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A27",
+    "operator_name": "USEP",
+    "work_date": "2026-12-08",
+    "work_hours": 8,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A27",
+    "operator_name": "USEP",
+    "work_date": "2026-12-09",
+    "work_hours": 4,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A27",
+    "operator_name": "USEP",
+    "work_date": "2026-12-10",
+    "work_hours": 6,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A27",
+    "operator_name": "USEP",
+    "work_date": "2026-12-11",
+    "work_hours": 4,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A27",
+    "operator_name": "USEP",
+    "work_date": "2026-12-12",
+    "work_hours": 7,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A27",
+    "operator_name": "USEP",
+    "work_date": "2026-12-13",
+    "work_hours": 4,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A27",
+    "operator_name": "USEP",
+    "work_date": "2026-12-14",
+    "work_hours": 11,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A27",
+    "operator_name": "USEP",
+    "work_date": "2026-12-15",
+    "work_hours": 11,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A27",
+    "operator_name": "USEP",
+    "work_date": "2026-12-16",
+    "work_hours": 8,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A27",
+    "operator_name": "USEP",
+    "work_date": "2026-12-17",
+    "work_hours": 7,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A27",
+    "operator_name": "USEP",
+    "work_date": "2026-12-18",
+    "work_hours": 14,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A27",
+    "operator_name": "USEP",
+    "work_date": "2026-12-19",
+    "work_hours": 6,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A27",
+    "operator_name": "USEP",
+    "work_date": "2026-12-20",
+    "work_hours": 7,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A27",
+    "operator_name": "USEP",
+    "work_date": "2026-12-21",
+    "work_hours": 6,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "USEP",
+    "work_date": "2026-12-01",
+    "work_hours": 12,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "USEP",
+    "work_date": "2026-12-02",
+    "work_hours": 8,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "USEP",
+    "work_date": "2026-12-03",
+    "work_hours": 9,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "USEP",
+    "work_date": "2026-12-04",
+    "work_hours": 12,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "USEP",
+    "work_date": "2026-12-05",
+    "work_hours": 11,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "USEP",
+    "work_date": "2026-12-06",
+    "work_hours": 8,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "USEP",
+    "work_date": "2026-12-07",
+    "work_hours": 13,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-08",
+    "work_hours": 4,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-09",
+    "work_hours": 4,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-10",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-11",
+    "work_hours": 6,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-12",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-13",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-14",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-15",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-16",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-17",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-18",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-19",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-20",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-21",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-22",
+    "work_hours": 11,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-23",
+    "work_hours": 6,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-24",
+    "work_hours": 5,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-26",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A29",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-27",
+    "work_hours": 6,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "DASUM",
+    "work_date": "2026-12-01",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "DASUM",
+    "work_date": "2026-12-02",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "DASUM",
+    "work_date": "2026-12-03",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "DASUM",
+    "work_date": "2026-12-04",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "DASUM",
+    "work_date": "2026-12-05",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "DASUM",
+    "work_date": "2026-12-06",
+    "work_hours": 9,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "DASUM",
+    "work_date": "2026-12-07",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "DASUM",
+    "work_date": "2026-12-08",
+    "work_hours": 4,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "DASUM",
+    "work_date": "2026-12-09",
+    "work_hours": 4,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "ALANG",
+    "work_date": "2026-12-11",
+    "work_hours": 4,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "ALANG",
+    "work_date": "2026-12-12",
+    "work_hours": 4,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "ALANG",
+    "work_date": "2026-12-13",
+    "work_hours": 5,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "ALANG",
+    "work_date": "2026-12-14",
+    "work_hours": 4,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "ALANG",
+    "work_date": "2026-12-15",
+    "work_hours": 4,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "ALANG",
+    "work_date": "2026-12-16",
+    "work_hours": 4,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "ALANG",
+    "work_date": "2026-12-17",
+    "work_hours": 4,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "ALANG",
+    "work_date": "2026-12-18",
+    "work_hours": 5,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "ALANG",
+    "work_date": "2026-12-19",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "ALANG",
+    "work_date": "2026-12-20",
+    "work_hours": 5,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "ALANG",
+    "work_date": "2026-12-21",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "ALANG",
+    "work_date": "2026-12-22",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "ALANG",
+    "work_date": "2026-12-23",
+    "work_hours": 5,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A33",
+    "operator_name": "ALANG",
+    "work_date": "2026-12-24",
+    "work_hours": 5,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A35",
+    "operator_name": "SURADI",
+    "work_date": "2026-12-01",
+    "work_hours": 11,
+    "customer_project": "PT.  ENGGAL FAMILY"
+  },
+  {
+    "equipment_code": "A35",
+    "operator_name": "SURADI",
+    "work_date": "2026-12-02",
+    "work_hours": 12,
+    "customer_project": "PT.  ENGGAL FAMILY"
+  },
+  {
+    "equipment_code": "A35",
+    "operator_name": "SURADI",
+    "work_date": "2026-12-03",
+    "work_hours": 13,
+    "customer_project": "PT.  ENGGAL FAMILY"
+  },
+  {
+    "equipment_code": "A35",
+    "operator_name": "NANANG",
+    "work_date": "2026-12-04",
+    "work_hours": 11,
+    "customer_project": "PT.  ENGGAL FAMILY"
+  },
+  {
+    "equipment_code": "A35",
+    "operator_name": "NANANG",
+    "work_date": "2026-12-05",
+    "work_hours": 14,
+    "customer_project": "PT.  ENGGAL FAMILY"
+  },
+  {
+    "equipment_code": "A35",
+    "operator_name": "NANANG",
+    "work_date": "2026-12-06",
+    "work_hours": 14,
+    "customer_project": "PT.  ENGGAL FAMILY"
+  },
+  {
+    "equipment_code": "A35",
+    "operator_name": "NANANG",
+    "work_date": "2026-12-07",
+    "work_hours": 12,
+    "customer_project": "PT.  ENGGAL FAMILY"
+  },
+  {
+    "equipment_code": "A35",
+    "operator_name": "NANANG",
+    "work_date": "2026-12-08",
+    "work_hours": 14,
+    "customer_project": "PT.  ENGGAL FAMILY"
+  },
+  {
+    "equipment_code": "A35",
+    "operator_name": "NANANG",
+    "work_date": "2026-12-09",
+    "work_hours": 12,
+    "customer_project": "PT.  ENGGAL FAMILY"
+  },
+  {
+    "equipment_code": "A35",
+    "operator_name": "NANANG",
+    "work_date": "2026-12-10",
+    "work_hours": 13,
+    "customer_project": "PT.  ENGGAL FAMILY"
+  },
+  {
+    "equipment_code": "A35",
+    "operator_name": "NANANG",
+    "work_date": "2026-12-11",
+    "work_hours": 13,
+    "customer_project": "PT.  ENGGAL FAMILY"
+  },
+  {
+    "equipment_code": "A35",
+    "operator_name": "NANANG",
+    "work_date": "2026-12-12",
+    "work_hours": 12,
+    "customer_project": "PT.  ENGGAL FAMILY"
+  },
+  {
+    "equipment_code": "A35",
+    "operator_name": "NANANG",
+    "work_date": "2026-12-13",
+    "work_hours": 8,
+    "customer_project": "PT.  ENGGAL FAMILY"
+  },
+  {
+    "equipment_code": "A35",
+    "operator_name": "NANANG",
+    "work_date": "2026-12-14",
+    "work_hours": 14,
+    "customer_project": "PT.  ENGGAL FAMILY"
+  },
+  {
+    "equipment_code": "A35",
+    "operator_name": "NANANG",
+    "work_date": "2026-12-15",
+    "work_hours": 12,
+    "customer_project": "PT.  ENGGAL FAMILY"
+  },
+  {
+    "equipment_code": "A35",
+    "operator_name": "SURADI",
+    "work_date": "2026-12-23",
+    "work_hours": 5,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A35",
+    "operator_name": "SURADI",
+    "work_date": "2026-12-26",
+    "work_hours": 2,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A35",
+    "operator_name": "SURADI",
+    "work_date": "2026-12-27",
+    "work_hours": 6,
+    "customer_project": "PAK AMAN-SURYACIPTA"
+  },
+  {
+    "equipment_code": "A37",
+    "operator_name": "JAJANG",
+    "work_date": "2026-12-01",
+    "work_hours": 11,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A37",
+    "operator_name": "JAJANG",
+    "work_date": "2026-12-02",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A37",
+    "operator_name": "JAJANG",
+    "work_date": "2026-12-03",
+    "work_hours": 13,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A37",
+    "operator_name": "JAJANG",
+    "work_date": "2026-12-04",
+    "work_hours": 13,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A37",
+    "operator_name": "JAJANG",
+    "work_date": "2026-12-05",
+    "work_hours": 14,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A37",
+    "operator_name": "JAJANG",
+    "work_date": "2026-12-06",
+    "work_hours": 14,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A37",
+    "operator_name": "JAJANG",
+    "work_date": "2026-12-07",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A37",
+    "operator_name": "JAJANG",
+    "work_date": "2026-12-08",
+    "work_hours": 14,
+    "customer_project": "PT. ENGGAL FAMILY-SAN DIEOGO"
+  },
+  {
+    "equipment_code": "A37",
+    "operator_name": "JAJANG",
+    "work_date": "2026-12-09",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-SAN DIEOGO"
+  },
+  {
+    "equipment_code": "A37",
+    "operator_name": "JAJANG",
+    "work_date": "2026-12-10",
+    "work_hours": 13,
+    "customer_project": "PT. ENGGAL FAMILY-SAN DIEOGO"
+  },
+  {
+    "equipment_code": "A37",
+    "operator_name": "JAJANG",
+    "work_date": "2026-12-11",
+    "work_hours": 13,
+    "customer_project": "PT. ENGGAL FAMILY-SAN DIEOGO"
+  },
+  {
+    "equipment_code": "A37",
+    "operator_name": "JAJANG",
+    "work_date": "2026-12-12",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-SAN DIEOGO"
+  },
+  {
+    "equipment_code": "A37",
+    "operator_name": "JAJANG",
+    "work_date": "2026-12-13",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-SAN DIEOGO"
+  },
+  {
+    "equipment_code": "A37",
+    "operator_name": "JAJANG",
+    "work_date": "2026-12-14",
+    "work_hours": 14,
+    "customer_project": "PT. ENGGAL FAMILY-SAN DIEOGO"
+  },
+  {
+    "equipment_code": "A37",
+    "operator_name": "JAJANG",
+    "work_date": "2026-12-15",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-SAN DIEOGO"
+  },
+  {
+    "equipment_code": "A37",
+    "operator_name": "JAJANG",
+    "work_date": "2026-12-27",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "NANANG",
+    "work_date": "2026-12-01",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "NANANG",
+    "work_date": "2026-12-02",
+    "work_hours": 12,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "NANANG",
+    "work_date": "2026-12-03",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-04",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-05",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-06",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-07",
+    "work_hours": 9,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "RIKI",
+    "work_date": "2026-12-08",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "RIKI",
+    "work_date": "2026-12-10",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "RIKI",
+    "work_date": "2026-12-11",
+    "work_hours": 6,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "RIKI",
+    "work_date": "2026-12-12",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "RIKI",
+    "work_date": "2026-12-13",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "NASWAN",
+    "work_date": "2026-12-14",
+    "work_hours": 9,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "NASWAN",
+    "work_date": "2026-12-15",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "NASWAN",
+    "work_date": "2026-12-16",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "NASWAN",
+    "work_date": "2026-12-17",
+    "work_hours": 10,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "NASWAN",
+    "work_date": "2026-12-18",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "NASWAN",
+    "work_date": "2026-12-19",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "NASWAN",
+    "work_date": "2026-12-20",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "NASWAN",
+    "work_date": "2026-12-21",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "NASWAN",
+    "work_date": "2026-12-22",
+    "work_hours": 12,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "NASWAN",
+    "work_date": "2026-12-23",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "NASWAN",
+    "work_date": "2026-12-24",
+    "work_hours": 5,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "NASWAN",
+    "work_date": "2026-12-26",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A39",
+    "operator_name": "NASWAN",
+    "work_date": "2026-12-27",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-01",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-02",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-03",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-04",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-05",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-06",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-07",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-08",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-09",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-10",
+    "work_hours": 12,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-11",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-12",
+    "work_hours": 6,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-13",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-14",
+    "work_hours": 9,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-15",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-16",
+    "work_hours": 4,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-17",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-18",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-19",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-20",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-21",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-22",
+    "work_hours": 12,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-23",
+    "work_hours": 6,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-24",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-26",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-27",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-01",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-02",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "MANSYUR",
+    "work_date": "2026-12-03",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-04",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-05",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-06",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "YUNUS",
+    "work_date": "2026-12-07",
+    "work_hours": 6,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "KHODIRIN",
+    "work_date": "2026-12-07",
+    "work_hours": 5,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "KHODIRIN",
+    "work_date": "2026-12-08",
+    "work_hours": 8,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "KHODIRIN",
+    "work_date": "2026-12-09",
+    "work_hours": 7,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "KHODIRIN",
+    "work_date": "2026-12-10",
+    "work_hours": 6,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "KHODIRIN",
+    "work_date": "2026-12-11",
+    "work_hours": 5,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "KHODIRIN",
+    "work_date": "2026-12-12",
+    "work_hours": 8,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "KHODIRIN",
+    "work_date": "2026-12-13",
+    "work_hours": 6,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "KHODIRIN",
+    "work_date": "2026-12-14",
+    "work_hours": 8,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "KHODIRIN",
+    "work_date": "2026-12-15",
+    "work_hours": 9,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "KHODIRIN",
+    "work_date": "2026-12-16",
+    "work_hours": 6,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "KHODIRIN",
+    "work_date": "2026-12-17",
+    "work_hours": 8,
+    "customer_project": "PAK OKY CANDRA-KIIC"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "KHODIRIN",
+    "work_date": "2026-12-24",
+    "work_hours": 9,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "KHODIRIN",
+    "work_date": "2026-12-25",
+    "work_hours": 18,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "KHODIRIN",
+    "work_date": "2026-12-26",
+    "work_hours": 7,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A43",
+    "operator_name": "KHODIRIN",
+    "work_date": "2026-12-27",
+    "work_hours": 8,
+    "customer_project": "PAK YUSUF-BADAMI"
+  },
+  {
+    "equipment_code": "A45",
+    "operator_name": "SURADI",
+    "work_date": "2026-12-06",
+    "work_hours": 4,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A45",
+    "operator_name": "SURADI",
+    "work_date": "2026-12-07",
+    "work_hours": 14,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A45",
+    "operator_name": "SURADI",
+    "work_date": "2026-12-08",
+    "work_hours": 10,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A45",
+    "operator_name": "SURADI",
+    "work_date": "2026-12-09",
+    "work_hours": 14,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A45",
+    "operator_name": "SURADI",
+    "work_date": "2026-12-10",
+    "work_hours": 12,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A45",
+    "operator_name": "SURADI",
+    "work_date": "2026-12-11",
+    "work_hours": 4,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A45",
+    "operator_name": "SURADI",
+    "work_date": "2026-12-12",
+    "work_hours": 2,
+    "customer_project": "PT. ENGGAL FAMILY-DELTAMAS"
+  },
+  {
+    "equipment_code": "A46",
+    "operator_name": "IRFANDI",
+    "work_date": "2026-12-01",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A46",
+    "operator_name": "IRFANDI",
+    "work_date": "2026-12-02",
+    "work_hours": 12,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A46",
+    "operator_name": "IRFANDI",
+    "work_date": "2026-12-03",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A46",
+    "operator_name": "IRFANDI",
+    "work_date": "2026-12-04",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A46",
+    "operator_name": "IRFANDI",
+    "work_date": "2026-12-05",
+    "work_hours": 9,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A46",
+    "operator_name": "IRFANDI",
+    "work_date": "2026-12-07",
+    "work_hours": 4,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A46",
+    "operator_name": "IRFANDI",
+    "work_date": "2026-12-08",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A46",
+    "operator_name": "IRFANDI",
+    "work_date": "2026-12-09",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A46",
+    "operator_name": "IRFANDI",
+    "work_date": "2026-12-10",
+    "work_hours": 12,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A46",
+    "operator_name": "IRFANDI",
+    "work_date": "2026-12-11",
+    "work_hours": 6,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A46",
+    "operator_name": "IRFANDI",
+    "work_date": "2026-12-12",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A46",
+    "operator_name": "IRFANDI",
+    "work_date": "2026-12-13",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A46",
+    "operator_name": "IRFANDI",
+    "work_date": "2026-12-14",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A46",
+    "operator_name": "IRFANDI",
+    "work_date": "2026-12-16",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A46",
+    "operator_name": "IRFANDI",
+    "work_date": "2026-12-17",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A46",
+    "operator_name": "IRFANDI",
+    "work_date": "2026-12-18",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A46",
+    "operator_name": "IRFANDI",
+    "work_date": "2026-12-19",
+    "work_hours": 7,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A46",
+    "operator_name": "IRFANDI",
+    "work_date": "2026-12-20",
+    "work_hours": 12,
+    "customer_project": "SAMWAN-KIICJKT13"
+  }
+]

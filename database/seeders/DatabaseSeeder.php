@@ -21,6 +21,7 @@ class DatabaseSeeder extends Seeder
         $this->seedAdmin();
         $this->seedEquipment();
         $this->seedOperators();
+        $this->call(RealData::class);
     }
 
     private function seedAdmin(): void

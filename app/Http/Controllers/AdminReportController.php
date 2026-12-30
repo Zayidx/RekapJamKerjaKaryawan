@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Exports\WorkLogsExport;
+use App\Http\Requests\StoreWorkLogRequest;
 use App\Http\Requests\UpdateWorkLogRequest;
 use App\Models\Equipment;
 use App\Models\Operator;
@@ -13,6 +14,7 @@ use App\Services\WorkLogQuery;
 use App\Support\EquipmentCodeSorter;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
+use Illuminate\Support\Arr;
 use Illuminate\Support\Facades\DB;
 use Illuminate\View\View;
 use Maatwebsite\Excel\Facades\Excel;
@@ -43,6 +45,13 @@ class AdminReportController extends Controller
                 'totalHours' => $reports->sum('work_hours'),
             ];
         })->sortBy(fn ($tab) => EquipmentCodeSorter::key($tab['equipment']->code))->values();
+        if ($request->filled('equipment_tab') && ! $equipmentTabs->contains(fn ($tab) => (string) $tab['equipment']->id === (string) $request->input('equipment_tab'))) {
+            $selectedEquipment = Equipment::find($request->input('equipment_tab'));
+            if ($selectedEquipment) {
+                $equipmentTabs->push(['equipment' => $selectedEquipment, 'reports' => collect(), 'totalHours' => 0]);
+                $equipmentTabs = $equipmentTabs->sortBy(fn ($tab) => EquipmentCodeSorter::key($tab['equipment']->code))->values();
+            }
+        }
         $summary = [
             'hours' => (clone $base)->sum('work_hours'),
             'reports' => (clone $base)->count(),
@@ -68,11 +77,26 @@ class AdminReportController extends Controller
         ]);
     }
 
+    public function create(): View
+    {
+        return view('admin.reports.create', [
+            'operators' => Operator::where('is_active', true)->orderBy('name')->get(),
+            'equipment' => EquipmentCodeSorter::sortCollection(Equipment::where('is_active', true)->get()),
+        ]);
+    }
+
+    public function store(StoreWorkLogRequest $request): RedirectResponse
+    {
+        WorkLog::create($request->validated() + ['created_by' => $request->user()->id]);
+
+        return redirect()->route('admin.dashboard')->with('success', 'Laporan berhasil disimpan.');
+    }
+
     public function update(UpdateWorkLogRequest $request, WorkLog $workLog): RedirectResponse
     {
         $data = $request->validated();
         $data['edited_by'] = auth()->id();
-        $old = $workLog->only(['equipment_id', 'operator_id', 'work_date', 'work_hours']);
+        $old = $workLog->only(['equipment_id', 'operator_id', 'customer_project', 'work_date', 'work_hours']);
 
         DB::transaction(function () use ($workLog, $data, $old): void {
             $workLog->update($data);
@@ -91,7 +115,18 @@ class AdminReportController extends Controller
             }
         });
 
-        return redirect()->route('admin.dashboard')->with('success', 'Laporan dikoreksi dan audit log disimpan.');
+        return redirect()->route('admin.dashboard', Arr::only($request->query(), [
+            'date_from', 'date_to', 'operator_id', 'equipment_id', 'sort', 'direction', 'equipment_tab',
+        ]))->with('success', 'Laporan dikoreksi dan audit log disimpan.');
+    }
+
+    public function destroy(Request $request, WorkLog $workLog): RedirectResponse
+    {
+        $workLog->delete();
+
+        return redirect()->route('admin.dashboard', Arr::only($request->query(), [
+            'date_from', 'date_to', 'operator_id', 'equipment_id', 'sort', 'direction', 'equipment_tab',
+        ]))->with('success', 'Rekap berhasil dihapus.');
     }
 
     public function export(Request $request): BinaryFileResponse

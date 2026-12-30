@@ -44,6 +44,26 @@ class WorkLogAuthorizationTest extends TestCase
         $this->actingAs($admin)->get(route('admin.reports.edit', $workLog))->assertOk();
     }
 
+    public function test_operator_customer_project_is_stored_in_uppercase_and_required(): void
+    {
+        $user = $this->operatorUser('Operator A');
+        $equipment = Equipment::factory()->create();
+        $data = [
+            'operator_id' => $user->operator->id,
+            'equipment_id' => $equipment->id,
+            'work_date' => today()->toDateString(),
+            'work_hours' => 8,
+        ];
+
+        $this->actingAs($user)->post(route('operator.reports.store'), $data)
+            ->assertSessionHasErrors('customer_project');
+
+        $this->post(route('operator.reports.store'), $data + ['customer_project' => '  samwan kiic  '])
+            ->assertRedirect(route('operator.history'));
+
+        $this->assertDatabaseHas('work_logs', ['customer_project' => 'SAMWAN KIIC']);
+    }
+
     private function operatorUser(string $name): User
     {
         $user = User::factory()->create(['name' => $name, 'role' => 'operator']);

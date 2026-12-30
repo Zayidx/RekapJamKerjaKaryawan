@@ -17,7 +17,7 @@ class WorkLogsExportTest extends TestCase
 {
     use RefreshDatabase;
 
-    public function test_export_creates_one_sheet_per_equipment_without_customer_project(): void
+    public function test_export_creates_one_sheet_per_equipment_with_customer_project(): void
     {
         $firstOperator = $this->createOperator('Operator A');
         $secondOperator = $this->createOperator('Operator B');
@@ -42,7 +42,7 @@ class WorkLogsExportTest extends TestCase
         $this->assertContains($secondEquipment->code, array_map(fn ($sheet) => $sheet->title(), $sheets));
         $this->assertInstanceOf(Export::class, new WorkLogsExport([]));
         $header = $sheets[0]->array()[3];
-        $this->assertSame(['Tanggal', 'Operator', 'Alat', 'Jam Kerja', 'Dibuat Oleh', 'Diperbarui Oleh'], $header);
+        $this->assertSame(['Tanggal', 'Operator', 'Alat', 'Customer Project', 'Jam Kerja', 'Dibuat Oleh', 'Diperbarui Oleh'], $header);
         $this->assertNotContains('Foto Laporan', $header);
         $this->assertNotContains('Customer / Project', $header);
     }
