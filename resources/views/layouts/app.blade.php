@@ -26,7 +26,7 @@
                     <p class="mt-1 text-sm text-neutral-400">Panel Admin</p>
                 </div>
                 <nav class="flex-1 space-y-1 px-3 py-4">
-                    <a href="{{ route('admin.dashboard') }}" @if(request()->routeIs('admin.dashboard')) aria-current="page" @endif class="aria-[current=page]:bg-amber-500/15 aria-[current=page]:text-amber-300 block rounded-md px-3 py-2.5 text-sm text-neutral-300 hover:bg-neutral-800 hover:text-white">Dashboard Rekap</a>
+                    <a href="{{ route('admin.dashboard') }}" @if(request()->routeIs('admin.dashboard', 'admin.reports.*')) aria-current="page" @endif class="aria-[current=page]:bg-amber-500/15 aria-[current=page]:text-amber-300 block rounded-md px-3 py-2.5 text-sm text-neutral-300 hover:bg-neutral-800 hover:text-white">Dashboard Rekap</a>
                     <a href="{{ route('admin.equipment.index') }}" @if(request()->routeIs('admin.equipment.index')) aria-current="page" @endif class="aria-[current=page]:bg-amber-500/15 aria-[current=page]:text-amber-300 block rounded-md px-3 py-2.5 text-sm text-neutral-300 hover:bg-neutral-800 hover:text-white">Data Alat</a>
                     <a href="{{ route('admin.operators.index') }}" @if(request()->routeIs('admin.operators.index')) aria-current="page" @endif class="aria-[current=page]:bg-amber-500/15 aria-[current=page]:text-amber-300 block rounded-md px-3 py-2.5 text-sm text-neutral-300 hover:bg-neutral-800 hover:text-white">Data Operator</a>
                     <a href="{{ route('admin.export-page') }}" @if(request()->routeIs('admin.export-page')) aria-current="page" @endif class="aria-[current=page]:bg-amber-500/15 aria-[current=page]:text-amber-300 block rounded-md px-3 py-2.5 text-sm text-neutral-300 hover:bg-neutral-800 hover:text-white">Ekspor Excel</a>
@@ -42,7 +42,7 @@
                 </div>
                 <nav id="admin-mobile-menu" data-mobile-menu class="hidden border-t border-neutral-800 px-4 py-3">
                     <div class="grid grid-cols-2 gap-2">
-                        <a href="{{ route('admin.dashboard') }}" @if(request()->routeIs('admin.dashboard')) aria-current="page" @endif class="aria-[current=page]:bg-amber-500/15 aria-[current=page]:text-amber-300 rounded-md border border-neutral-700 px-3 py-2 text-center text-xs text-neutral-300">Dashboard</a>
+                        <a href="{{ route('admin.dashboard') }}" @if(request()->routeIs('admin.dashboard', 'admin.reports.*')) aria-current="page" @endif class="aria-[current=page]:bg-amber-500/15 aria-[current=page]:text-amber-300 rounded-md border border-neutral-700 px-3 py-2 text-center text-xs text-neutral-300">Dashboard</a>
                         <a href="{{ route('admin.equipment.index') }}" @if(request()->routeIs('admin.equipment.index')) aria-current="page" @endif class="aria-[current=page]:bg-amber-500/15 aria-[current=page]:text-amber-300 rounded-md border border-neutral-700 px-3 py-2 text-center text-xs text-neutral-300">Alat</a>
                         <a href="{{ route('admin.operators.index') }}" @if(request()->routeIs('admin.operators.index')) aria-current="page" @endif class="aria-[current=page]:bg-amber-500/15 aria-[current=page]:text-amber-300 rounded-md border border-neutral-700 px-3 py-2 text-center text-xs text-neutral-300">Operator</a>
                         <a href="{{ route('admin.export-page') }}" @if(request()->routeIs('admin.export-page')) aria-current="page" @endif class="aria-[current=page]:bg-amber-500/15 aria-[current=page]:text-amber-300 rounded-md border border-neutral-700 px-3 py-2 text-center text-xs text-neutral-300">Ekspor Excel</a>
@@ -61,9 +61,9 @@
                 </div>
                 <nav id="operator-mobile-menu" data-mobile-menu class="hidden border-t border-neutral-800 px-4 py-3">
                     <div class="grid grid-cols-2 gap-2">
-                        <a href="{{ route('operator.dashboard') }}" class="rounded-md border border-neutral-700 px-3 py-2 text-center text-xs text-neutral-300">Dashboard</a>
-                        <a href="{{ route('operator.reports.create') }}" class="rounded-md border border-neutral-700 px-3 py-2 text-center text-xs text-neutral-300">Input Laporan</a>
-                        <a href="{{ route('operator.history') }}" class="rounded-md border border-neutral-700 px-3 py-2 text-center text-xs text-neutral-300">Riwayat</a>
+                        <a href="{{ route('operator.dashboard') }}" @if(request()->routeIs('operator.dashboard')) aria-current="page" @endif class="aria-[current=page]:border-amber-500 aria-[current=page]:text-amber-300 rounded-md border border-neutral-700 px-3 py-2 text-center text-xs text-neutral-300">Dashboard</a>
+                        <a href="{{ route('operator.reports.create') }}" @if(request()->routeIs('operator.reports.create')) aria-current="page" @endif class="aria-[current=page]:border-amber-500 aria-[current=page]:text-amber-300 rounded-md border border-neutral-700 px-3 py-2 text-center text-xs text-neutral-300">Input Laporan</a>
+                        <a href="{{ route('operator.history') }}" @if(request()->routeIs('operator.history')) aria-current="page" @endif class="aria-[current=page]:border-amber-500 aria-[current=page]:text-amber-300 rounded-md border border-neutral-700 px-3 py-2 text-center text-xs text-neutral-300">Riwayat</a>
                         <form method="POST" action="{{ route('logout') }}">@csrf<button type="submit" class="w-full rounded-md border border-red-900 px-3 py-2 text-xs text-red-400">Keluar</button></form>
                     </div>
                 </nav>
@@ -76,9 +76,9 @@
             </header>
             <main class="pb-20">@yield('content')</main>
             <nav class="fixed inset-x-0 bottom-0 z-40 grid grid-cols-4 border-t border-neutral-800 bg-neutral-900 lg:hidden">
-                <a href="{{ route('operator.dashboard') }}" class="py-3 text-center text-xs text-neutral-400 hover:text-amber-400">Dashboard</a>
-                <a href="{{ route('operator.reports.create') }}" class="py-3 text-center text-xs text-neutral-400 hover:text-amber-400">Input</a>
-                <a href="{{ route('operator.history') }}" class="py-3 text-center text-xs text-neutral-400 hover:text-amber-400">Riwayat</a>
+                <a href="{{ route('operator.dashboard') }}" @if(request()->routeIs('operator.dashboard')) aria-current="page" @endif class="aria-[current=page]:text-amber-300 py-3 text-center text-xs text-neutral-400 hover:text-amber-400">Dashboard</a>
+                <a href="{{ route('operator.reports.create') }}" @if(request()->routeIs('operator.reports.create')) aria-current="page" @endif class="aria-[current=page]:text-amber-300 py-3 text-center text-xs text-neutral-400 hover:text-amber-400">Input</a>
+                <a href="{{ route('operator.history') }}" @if(request()->routeIs('operator.history', 'operator.reports.edit')) aria-current="page" @endif class="aria-[current=page]:text-amber-300 py-3 text-center text-xs text-neutral-400 hover:text-amber-400">Riwayat</a>
                 <form method="POST" action="{{ route('logout') }}">@csrf<button class="w-full py-3 text-xs text-neutral-400 hover:text-red-400">Keluar</button></form>
             </nav>
         @endif

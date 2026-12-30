@@ -37,6 +37,24 @@ class AdminDashboardTest extends TestCase
             ->assertSeeText('Reset');
     }
 
+    public function test_insights_follow_active_filters_and_show_empty_state(): void
+    {
+        $admin = User::factory()->create(['role' => 'admin']);
+        $first = WorkLog::factory()->create(['work_hours' => 8, 'customer_project' => 'PROJECT A']);
+        WorkLog::factory()->create(['work_hours' => 4, 'customer_project' => 'PROJECT B']);
+
+        $this->actingAs($admin)->get(route('admin.dashboard', ['equipment_id' => $first->equipment_id]))
+            ->assertOk()
+            ->assertSeeText('Operator paling rajin')
+            ->assertSeeText('Customer project teratas')
+            ->assertSeeText('PROJECT A')
+            ->assertDontSeeText('PROJECT B');
+
+        $this->get(route('admin.dashboard', ['date_to' => '2000-01-01']))
+            ->assertOk()
+            ->assertSeeText('Belum ada data pada filter ini.');
+    }
+
     public function test_admin_can_create_report_and_keep_selected_equipment_after_sorting(): void
     {
         $admin = User::factory()->create(['role' => 'admin']);

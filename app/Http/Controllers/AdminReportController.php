@@ -58,10 +58,25 @@ class AdminReportController extends Controller
             'equipment' => Equipment::where('is_active', true)->count(),
             'operators' => Operator::where('is_active', true)->count(),
         ];
+        $topOperators = $tabLogs->groupBy('operator_id')->map(fn ($logs): array => [
+            'name' => $logs->first()->operator->name,
+            'reports' => $logs->count(),
+            'hours' => $logs->sum('work_hours'),
+        ])->sortByDesc('reports')->take(5)->values();
+        $topEquipment = $equipmentTabs->filter(fn ($tab) => $tab['reports']->isNotEmpty())
+            ->sortByDesc('totalHours')->take(5)->values();
+        $topProjects = $tabLogs->groupBy('customer_project')->map(fn ($logs, $name): array => [
+            'name' => $name,
+            'reports' => $logs->count(),
+            'hours' => $logs->sum('work_hours'),
+        ])->sortByDesc('hours')->take(5)->values();
 
         return view('admin.dashboard', [
             'equipmentTabs' => $equipmentTabs,
             'summary' => $summary,
+            'topOperators' => $topOperators,
+            'topEquipment' => $topEquipment,
+            'topProjects' => $topProjects,
             'filters' => $filters,
             'operators' => Operator::orderBy('name')->get(),
             'equipment' => EquipmentCodeSorter::sortCollection(Equipment::all()),

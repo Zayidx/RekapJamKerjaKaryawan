@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('content')
 <div class="mx-auto max-w-2xl p-4 md:p-6">
-    <h1 class="mb-6 text-2xl font-semibold">Buat Rekap</h1>
+    <header class="mb-6"><a href="{{ route('admin.dashboard') }}" class="text-sm text-neutral-400 hover:text-amber-400">← Kembali ke dashboard</a><h1 class="mt-4 text-2xl font-semibold">Buat Rekap</h1><p class="mt-1 text-sm text-neutral-400">Pilih operator dan alat, lalu isi detail pekerjaan.</p></header>
     <form method="POST" action="{{ route('admin.reports.store') }}" class="space-y-4 rounded-lg border border-neutral-800 bg-neutral-900 p-4 md:p-6">
         @csrf
         <label class="block text-sm text-neutral-300">Operator
