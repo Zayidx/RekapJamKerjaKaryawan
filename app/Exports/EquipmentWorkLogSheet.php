@@ -35,7 +35,7 @@ class EquipmentWorkLogSheet implements Export, FromArray, WithColumnWidths, With
         $rows = [
             ['REKAP PENGGUNAAN ALAT - '.$this->equipment->code.' - '.$this->equipment->name],
             ['Periode: '.$period],
-            [],
+            [null],
             ['Tanggal', 'Operator', 'Alat', 'Customer Project', 'Jam Kerja', 'Dibuat Oleh', 'Diperbarui Oleh'],
         ];
         $totalHours = 0;
@@ -82,7 +82,7 @@ class EquipmentWorkLogSheet implements Export, FromArray, WithColumnWidths, With
                 'alignment' => ['horizontal' => Alignment::HORIZONTAL_CENTER],
                 'fill' => ['fillType' => Fill::FILL_SOLID, 'startColor' => ['rgb' => 'F3F4F6']],
             ],
-            4 => [
+            'A4:G4' => [
                 'font' => ['bold' => true, 'size' => 10, 'color' => ['rgb' => 'FFFFFF']],
                 'fill' => ['fillType' => Fill::FILL_SOLID, 'startColor' => ['rgb' => '1F4E78']],
                 'alignment' => ['horizontal' => Alignment::HORIZONTAL_CENTER],

@@ -11,6 +11,8 @@ use App\Models\WorkLog;
 use App\Support\EquipmentCodeSorter;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Maatwebsite\Excel\Concerns\Export;
+use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
+use PhpOffice\PhpSpreadsheet\Style\Fill;
 use Tests\TestCase;
 
 class WorkLogsExportTest extends TestCase
@@ -55,6 +57,22 @@ class WorkLogsExportTest extends TestCase
             ->get(route('admin.export'))
             ->assertOk()
             ->assertDownload('rekap-laporan.xlsx');
+    }
+
+    public function test_excel_export_applies_blue_fill_only_to_table_header(): void
+    {
+        $admin = User::factory()->create(['role' => 'admin']);
+        WorkLog::factory()->create();
+
+        $response = $this->actingAs($admin)->get(route('admin.export'));
+        $response->assertOk();
+        $sheet = (new Xlsx)->load($response->baseResponse->getFile()->getPathname())->getActiveSheet();
+
+        $this->assertSame('Tanggal', $sheet->getCell('A4')->getValue());
+        $this->assertSame('1F4E78', $sheet->getStyle('A4')->getFill()->getStartColor()->getRGB());
+        $this->assertSame('1F4E78', $sheet->getStyle('G4')->getFill()->getStartColor()->getRGB());
+        $this->assertSame(Fill::FILL_NONE, $sheet->getStyle('H4')->getFill()->getFillType());
+        $this->assertSame(Fill::FILL_NONE, $sheet->getStyle('A5')->getFill()->getFillType());
     }
 
     public function test_equipment_code_natural_sort_uses_numeric_suffix(): void
