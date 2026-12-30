@@ -2324,27 +2324,6 @@
     "customer_project": "PT.  ENGGAL FAMILY"
   },
   {
-    "equipment_code": "A35",
-    "operator_name": "SURADI",
-    "work_date": "2026-12-23",
-    "work_hours": 5,
-    "customer_project": "PAK AMAN-SURYACIPTA"
-  },
-  {
-    "equipment_code": "A35",
-    "operator_name": "SURADI",
-    "work_date": "2026-12-26",
-    "work_hours": 2,
-    "customer_project": "PAK AMAN-SURYACIPTA"
-  },
-  {
-    "equipment_code": "A35",
-    "operator_name": "SURADI",
-    "work_date": "2026-12-27",
-    "work_hours": 6,
-    "customer_project": "PAK AMAN-SURYACIPTA"
-  },
-  {
     "equipment_code": "A37",
     "operator_name": "JAJANG",
     "work_date": "2026-12-01",
@@ -2635,13 +2614,6 @@
     "equipment_code": "A41",
     "operator_name": "SYAHRUL",
     "work_date": "2026-12-01",
-    "work_hours": 8,
-    "customer_project": "SAMWAN-KIICJKT13"
-  },
-  {
-    "equipment_code": "A41",
-    "operator_name": "SYAHRUL",
-    "work_date": "2026-12-02",
     "work_hours": 8,
     "customer_project": "SAMWAN-KIICJKT13"
   },
@@ -3140,6 +3112,27 @@
     "operator_name": "IRFANDI",
     "work_date": "2026-12-20",
     "work_hours": 12,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A13",
+    "operator_name": "RIVAL",
+    "work_date": "2026-12-10",
+    "work_hours": 8,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A41",
+    "operator_name": "SYAHRUL",
+    "work_date": "2026-12-02",
+    "work_hours": 12,
+    "customer_project": "SAMWAN-KIICJKT13"
+  },
+  {
+    "equipment_code": "A46",
+    "operator_name": "IRFANDI",
+    "work_date": "2026-12-15",
+    "work_hours": 7,
     "customer_project": "SAMWAN-KIICJKT13"
   }
 ]
